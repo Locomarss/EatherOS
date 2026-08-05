@@ -472,3 +472,254 @@ section{
     scroll-margin-top:100px;
 
 }
+
+/* ========================================= */
+/*              RESPONSIVE                   */
+/* ========================================= */
+
+/* Tablets */
+@media (max-width: 1024px){
+
+    header{
+        padding:0 5%;
+    }
+
+    nav{
+        gap:20px;
+    }
+
+    .hero{
+        gap:30px;
+    }
+
+    .hero h1{
+        font-size:56px;
+    }
+
+    .hero p{
+        font-size:17px;
+    }
+
+    .video-container video{
+        width:115%;
+    }
+
+    .slider-track{
+        gap:70px;
+    }
+
+    .product-preview img{
+        width:70%;
+    }
+
+}
+
+
+/* Móviles */
+@media (max-width:768px){
+
+    /* HEADER */
+
+    header{
+
+        height:auto;
+
+        padding:18px 25px;
+
+        flex-direction:column;
+
+        gap:18px;
+
+    }
+
+    .logo{
+
+        justify-content:center;
+
+    }
+
+    nav{
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+        gap:18px;
+
+    }
+
+    header button{
+
+        width:100%;
+
+        max-width:260px;
+
+    }
+
+    /* HERO */
+
+    .hero{
+
+        flex-direction:column;
+
+        text-align:center;
+
+        min-height:auto;
+
+        padding-top:170px;
+
+        gap:50px;
+
+    }
+
+    .hero-left,
+
+    .hero-right{
+
+        max-width:100%;
+
+        width:100%;
+
+        transform:none;
+
+    }
+
+    .hero h1{
+
+        font-size:46px;
+
+        letter-spacing:-1px;
+
+    }
+
+    .hero p{
+
+        font-size:16px;
+
+        max-width:100%;
+
+    }
+
+    .buttons{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+    .primary,
+
+    .secondary{
+
+        width:100%;
+
+        max-width:300px;
+
+    }
+
+    .video-container{
+
+        max-width:100%;
+
+    }
+
+    .video-container video{
+
+        width:100%;
+
+    }
+
+    /* CARRUSEL */
+
+    .apps-title p{
+
+        font-size:18px;
+
+    }
+
+    .slider-track{
+
+        gap:55px;
+
+    }
+
+    .logo-box{
+
+        width:80px;
+
+        height:80px;
+
+    }
+
+    /* FEATURES */
+
+    .features{
+
+        display:grid;
+
+        grid-template-columns:1fr;
+
+        gap:25px;
+
+    }
+
+    /* PRODUCTO */
+
+    .preview-content h2{
+
+        font-size:34px;
+
+    }
+
+    .preview-content p{
+
+        font-size:16px;
+
+    }
+
+    .product-preview img{
+
+        width:100%;
+
+        transform:none;
+
+    }
+
+}
+
+
+/* Teléfonos pequeños */
+@media (max-width:480px){
+
+    section{
+
+        padding:70px 22px;
+
+    }
+
+    .hero h1{
+
+        font-size:36px;
+
+    }
+
+    .hero p{
+
+        font-size:15px;
+
+    }
+
+    .slider-track{
+
+        gap:40px;
+
+    }
+
+    .preview-content h2{
+
+        font-size:28px;
+
+    }
+
+}
