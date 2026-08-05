@@ -473,19 +473,31 @@ section{
 
 }
 
-/* ========================================= */
-/*              RESPONSIVE                   */
-/* ========================================= */
+/* ================================================= */
+/*              RESPONSIVE EATHER OS                 */
+/* ================================================= */
 
-/* Tablets */
-@media (max-width: 1024px){
+/* ---------- Pantallas grandes ---------- */
 
-    header{
-        padding:0 5%;
+@media (max-width:1400px){
+
+    .hero h1{
+        font-size:64px;
     }
 
-    nav{
-        gap:20px;
+    .video-container video{
+        width:115%;
+    }
+
+}
+
+
+/* ---------- Laptop ---------- */
+
+@media (max-width:1200px){
+
+    section{
+        padding:90px 6%;
     }
 
     .hero{
@@ -501,62 +513,39 @@ section{
     }
 
     .video-container video{
-        width:115%;
-    }
-
-    .slider-track{
-        gap:70px;
-    }
-
-    .product-preview img{
-        width:70%;
+        width:105%;
     }
 
 }
 
 
-/* Móviles */
-@media (max-width:768px){
+/* ---------- Tablet ---------- */
 
-    /* HEADER */
+@media (max-width:992px){
 
     header{
 
+        padding:18px 5%;
+
+        flex-wrap:wrap;
+
         height:auto;
 
-        padding:18px 25px;
-
-        flex-direction:column;
-
         gap:18px;
-
-    }
-
-    .logo{
-
-        justify-content:center;
 
     }
 
     nav{
 
-        flex-wrap:wrap;
+        width:100%;
 
         justify-content:center;
 
-        gap:18px;
+        flex-wrap:wrap;
+
+        gap:20px;
 
     }
-
-    header button{
-
-        width:100%;
-
-        max-width:260px;
-
-    }
-
-    /* HERO */
 
     .hero{
 
@@ -566,14 +555,13 @@ section{
 
         min-height:auto;
 
-        padding-top:170px;
+        padding-top:150px;
 
-        gap:50px;
+        gap:40px;
 
     }
 
     .hero-left,
-
     .hero-right{
 
         max-width:100%;
@@ -586,41 +574,27 @@ section{
 
     .hero h1{
 
-        font-size:46px;
-
-        letter-spacing:-1px;
+        font-size:50px;
 
     }
 
     .hero p{
 
-        font-size:16px;
+        margin:auto;
 
-        max-width:100%;
+        margin-bottom:35px;
 
     }
 
     .buttons{
 
-        flex-direction:column;
-
-        align-items:center;
-
-    }
-
-    .primary,
-
-    .secondary{
-
-        width:100%;
-
-        max-width:300px;
+        justify-content:center;
 
     }
 
     .video-container{
 
-        max-width:100%;
+        max-width:750px;
 
     }
 
@@ -630,7 +604,95 @@ section{
 
     }
 
-    /* CARRUSEL */
+    .features{
+
+        display:grid;
+
+        grid-template-columns:repeat(2,1fr);
+
+        gap:25px;
+
+    }
+
+    .product-preview img{
+
+        width:80%;
+
+        transform:none;
+
+    }
+
+}
+
+
+/* ---------- Teléfonos ---------- */
+
+@media (max-width:768px){
+
+    section{
+
+        padding:70px 24px;
+
+    }
+
+    header{
+
+        flex-direction:column;
+
+        padding:18px;
+
+    }
+
+    nav{
+
+        flex-direction:column;
+
+        gap:15px;
+
+    }
+
+    header button{
+
+        width:100%;
+
+    }
+
+    .hero{
+
+        padding-top:180px;
+
+    }
+
+    .hero h1{
+
+        font-size:40px;
+
+        line-height:1.15;
+
+    }
+
+    .hero p{
+
+        font-size:16px;
+
+        line-height:1.7;
+
+    }
+
+    .buttons{
+
+        flex-direction:column;
+
+        gap:15px;
+
+    }
+
+    .primary,
+    .secondary{
+
+        width:100%;
+
+    }
 
     .apps-title p{
 
@@ -652,19 +714,19 @@ section{
 
     }
 
-    /* FEATURES */
+    .logo-box img{
 
-    .features{
+        max-width:60px;
 
-        display:grid;
-
-        grid-template-columns:1fr;
-
-        gap:25px;
+        max-height:60px;
 
     }
 
-    /* PRODUCTO */
+    .features{
+
+        grid-template-columns:1fr;
+
+    }
 
     .preview-content h2{
 
@@ -682,25 +744,24 @@ section{
 
         width:100%;
 
-        transform:none;
-
     }
 
 }
 
 
-/* Teléfonos pequeños */
+/* ---------- Móviles pequeños ---------- */
+
 @media (max-width:480px){
 
-    section{
+    .hero{
 
-        padding:70px 22px;
+        padding-top:190px;
 
     }
 
     .hero h1{
 
-        font-size:36px;
+        font-size:32px;
 
     }
 
@@ -710,15 +771,33 @@ section{
 
     }
 
+    .logo img{
+
+        width:34px;
+
+    }
+
+    .logo span{
+
+        font-size:20px;
+
+    }
+
     .slider-track{
 
-        gap:40px;
+        gap:35px;
 
     }
 
     .preview-content h2{
 
         font-size:28px;
+
+    }
+
+    footer{
+
+        padding:40px 20px;
 
     }
 
