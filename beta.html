@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EATHER OS | Inicio de sesión</title>
+
+    <link rel="icon" href="logo.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="beta.css">
+
+</head>
+
+<body>
+
+<a href="index.html" class="back-button">
+
+    ← Volver a la página principal
+
+</a>
+
+
+<div class="page">
+
+    <!-- ======================= -->
+    <!-- LOGIN -->
+    <!-- ======================= -->
+
+    <section class="login-section">
+
+        <div class="login-card">
+
+            <h1>
+
+                Únete a la Beta
+
+            </h1>
+
+            <p class="subtitle">
+
+                Sé de los primeros en probar EATHER OS.
+
+            </p>
+
+            <form id="betaForm">
+
+                <div class="input-group">
+
+                    <label>
+
+                        Correo electrónico
+
+                    </label>
+
+                    <input
+                        type="email"
+                        name="email"
+                        placeholder="ejemplo@gmail.com"
+                        required>
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label>
+
+                        ¿Cuál es tu profesión?
+
+                    </label>
+
+                    <input
+                        type="text"
+                        name="profession"
+                        placeholder="Desarrollador, diseñador, estudiante..."
+                        required>
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label>
+
+                        ¿Para qué utilizarías EATHER OS?
+
+                    </label>
+
+                    <textarea
+
+                        name="usage"
+
+                        rows="6"
+
+                        placeholder="Cuéntanos cómo usarías EATHER OS..."
+
+                        required
+
+                    ></textarea>
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="beta-button">
+
+                    Unirme a la versión Beta
+
+                </button>
+
+            </form>
+
+            <p class="small-text">
+
+                Al enviar este formulario te unirás automáticamente
+                a la lista de espera de EATHER OS.
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ======================= -->
+    <!-- ILUSTRACIÓN -->
+    <!-- ======================= -->
+
+    <section class="visual-section">
+
+        <div class="orbit-container">
+
+            <!-- Centro -->
+
+            <div class="center-logo">
+
+                <img
+                    src="logo.png"
+                    alt="EATHER OS">
+
+            </div>
+
+
+            <!-- Órbita -->
+
+            <div class="orbit">
+
+                <img src="chatgpt.png">
+
+                <img src="spotify.webp">
+
+                <img src="google.svg">
+
+                <img src="youtube.webp">
+
+                <img src="github.png">
+
+                <img src="discord.webp">
+
+                <img src="opera.png">
+
+                <img src="whatsapp.png">
+
+                <img src="vscode.webp">
+
+                <img src="word.webp">
+
+            </div>
+
+        </div>
+
+    </section>
+
+</div>
+
+<!-- SweetAlert -->
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+<!-- EmailJS -->
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<!-- JS -->
+
+<script src="beta-form.js"></script>
+
+<script src="beta-animation.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script src="emailjs-config.js"></script>
+
+<script src="beta-form.js"></script>
+
+</body>
+</html>
