@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /* ================================================= */
 /*                   FEATURES                        */
 /* ================================================= */
@@ -329,3 +330,336 @@
     }
 
 }
+=======
+/* ================================================= */
+/*                   FEATURES                        */
+/* ================================================= */
+
+.features{
+
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:28px;
+
+    margin-top:50px;
+
+}
+
+.card{
+
+    background:#fff;
+
+    border:1px solid #E8E8E8;
+
+    border-radius:24px;
+
+    padding:34px;
+
+    transition:.35s ease;
+
+    box-shadow:
+        0 10px 35px rgba(0,0,0,.04);
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#302851;
+
+    box-shadow:
+        0 20px 45px rgba(48,40,81,.12);
+
+}
+
+.card h3{
+
+    font-family:"Space Grotesk",sans-serif;
+
+    font-size:22px;
+
+    margin-bottom:14px;
+
+    color:#111;
+
+}
+
+.card p{
+
+    color:#666;
+
+    line-height:1.75;
+
+    font-size:15px;
+
+}
+
+
+/* ========================================= */
+/*                 TABLETS                    */
+/* ========================================= */
+
+@media (max-width:992px){
+
+    .features{
+
+        grid-template-columns:repeat(2,1fr);
+
+        gap:22px;
+
+    }
+
+}
+
+
+/* ========================================= */
+/*                 MÓVILES                    */
+/* ========================================= */
+
+@media (max-width:768px){
+
+    .features{
+
+        display:flex;
+
+        overflow-x:auto;
+
+        gap:18px;
+
+        padding:5px 5px 18px;
+
+        scroll-snap-type:x mandatory;
+
+        scroll-padding-left:22px;
+
+        -webkit-overflow-scrolling:touch;
+
+    }
+
+    .features::-webkit-scrollbar{
+
+        display:none;
+
+    }
+
+    .features{
+
+        scrollbar-width:none;
+
+    }
+
+    .card{
+
+        flex:0 0 86%;
+
+        min-width:86%;
+
+        scroll-snap-align:center;
+
+        padding:28px;
+
+    }
+
+    .card h3{
+
+        font-size:21px;
+
+    }
+
+    .card p{
+
+        font-size:15px;
+
+    }
+
+}
+
+
+/* ========================================= */
+/*           MÓVILES PEQUEÑOS                 */
+/* ========================================= */
+
+@media (max-width:480px){
+
+    .card{
+
+        flex:0 0 90%;
+
+        min-width:90%;
+
+        padding:24px;
+
+    }
+
+    .card h3{
+
+        font-size:20px;
+
+    }
+
+}
+
+/* ========================================= */
+/*               FEATURES                     */
+/* ========================================= */
+
+.features{
+
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:28px;
+
+    margin-top:60px;
+
+}
+
+.card{
+
+    background:#fff;
+
+    border:1px solid #E8E8E8;
+
+    border-radius:24px;
+
+    padding:34px;
+
+    transition:
+    transform .35s ease,
+    box-shadow .35s ease,
+    border-color .35s ease;
+
+    box-shadow:
+    0 8px 25px rgba(0,0,0,.04);
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#302851;
+
+    box-shadow:
+    0 20px 50px rgba(48,40,81,.12);
+
+}
+
+.card h3{
+
+    font-family:"Space Grotesk";
+
+    font-size:23px;
+
+    color:#111;
+
+    margin-bottom:16px;
+
+}
+
+.card p{
+
+    color:#666;
+
+    line-height:1.8;
+
+    font-size:16px;
+
+}
+
+/* ========================================= */
+/*               TABLETS                      */
+/* ========================================= */
+
+@media (max-width:992px){
+
+    .features{
+
+        grid-template-columns:repeat(2,1fr);
+
+        gap:22px;
+
+    }
+
+}
+
+/* ========================================= */
+/*          SCROLL HORIZONTAL MOBILE          */
+/* ========================================= */
+
+@media (max-width:768px){
+
+    .features{
+
+        display:flex;
+
+        overflow-x:auto;
+
+        gap:20px;
+
+        padding:10px 0 15px;
+
+        scroll-snap-type:x mandatory;
+
+        scroll-padding-left:24px;
+
+        -webkit-overflow-scrolling:touch;
+
+    }
+
+    .features::-webkit-scrollbar{
+
+        display:none;
+
+    }
+
+    .features{
+
+        scrollbar-width:none;
+
+    }
+
+    .card{
+
+        min-width:300px;
+
+        max-width:300px;
+
+        flex:none;
+
+        scroll-snap-align:start;
+
+    }
+
+}
+
+/* ========================================= */
+/*            MÓVILES PEQUEÑOS                */
+/* ========================================= */
+
+@media (max-width:480px){
+
+    .card{
+
+        min-width:270px;
+
+        max-width:270px;
+
+        padding:28px;
+
+    }
+
+    .card h3{
+
+        font-size:21px;
+
+    }
+
+    .card p{
+
+        font-size:15px;
+
+    }
+
+}
+>>>>>>> 828302a756b67d9a4c769523452d08a5f5a1246a
