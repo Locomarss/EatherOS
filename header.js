@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 window.addEventListener("scroll", () => {
 
     const header = document.querySelector("header");
@@ -19,7 +19,7 @@ window.addEventListener("scroll", () => {
 
     }
 
-=======
+
 window.addEventListener("scroll", () => {
 
     const header = document.querySelector("header");
@@ -40,5 +40,5 @@ window.addEventListener("scroll", () => {
 
     }
 
->>>>>>> 828302a756b67d9a4c769523452d08a5f5a1246a
+
 });
