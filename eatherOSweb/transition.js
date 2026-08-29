@@ -1,30 +1,30 @@
-const links = document.querySelectorAll("a");
+    const links = document.querySelectorAll("a");
 
-links.forEach(link => {
+    links.forEach(link => {
 
-    link.addEventListener("click", function(e){
+        link.addEventListener("click", function(e){
 
-        const href = this.getAttribute("href");
+            const href = this.getAttribute("href");
 
-        if(
-            href &&
-            !href.startsWith("#") &&
-            !href.startsWith("http")
-        ){
+            if(
+                href &&
+                !href.startsWith("#") &&
+                !href.startsWith("http")
+            ){
 
-            e.preventDefault();
+                e.preventDefault();
 
-            document.body.classList.add("fade-out");
+                document.body.classList.add("fade-out");
 
-            setTimeout(()=>{
+                setTimeout(()=>{
 
-                window.location.href = href;
+                    window.location.href = href;
 
-            },350);
+                },350);
 
-        }
+            }
+
+        });
 
     });
-
-});
 

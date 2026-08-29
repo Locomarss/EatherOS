@@ -1,4 +1,4 @@
-
+<<<<<<< HEAD
 /* ========================================= */
 /*          EATHER OS - EMAILJS CONFIG       */
 /* ========================================= */
@@ -34,6 +34,7 @@ const EMAILJS_CONFIG = {
 
     templateID: "template_xse38lo"
 
+=======
 /* ========================================= */
 /*          EATHER OS - EMAILJS CONFIG       */
 /* ========================================= */
@@ -69,5 +70,5 @@ const EMAILJS_CONFIG = {
 
     templateID: "template_xse38lo"
 
-
+>>>>>>> 828302a756b67d9a4c769523452d08a5f5a1246a
 };
