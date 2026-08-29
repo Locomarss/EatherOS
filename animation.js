@@ -9,4 +9,3 @@ setInterval(()=>{
     pill.style.transform=`translateY(${position}px)`;
 
 },1800);
-
