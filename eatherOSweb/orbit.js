@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 /* ==========================================
    EATHER OS - ORBIT
    Logo centrado en el borde derecho
@@ -380,7 +380,7 @@ document.addEventListener("DOMContentLoaded", () => {
         updateOrbit
     );
 
-=======
+
 /* ==========================================
    EATHER OS - ORBIT
    Logo centrado en el borde derecho
@@ -762,5 +762,5 @@ document.addEventListener("DOMContentLoaded", () => {
         updateOrbit
     );
 
->>>>>>> 828302a756b67d9a4c769523452d08a5f5a1246a
+
 });
