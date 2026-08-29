@@ -1,122 +1,34 @@
-
-/* ================================================= */
-/*                     HERO                          */
-/* ================================================= */
-
 .hero{
 
     display:flex;
+
     justify-content:space-between;
+
     align-items:center;
 
-    gap:70px;
+    gap:60px;
+
+    flex-wrap:nowrap;
 
     min-height:calc(100vh - 80px);
 
-    padding-top:40px;
+    padding-top:100px;
 
 }
 
-/* ======================================= */
-/* TEXTO */
-/* ======================================= */
+
 
 .hero-left{
 
     flex:1;
+
     max-width:48%;
 
-}
-
-.hero h1{
-
-    font-family:"Space Grotesk";
-    font-size:72px;
-    line-height:1.05;
-    letter-spacing:-2px;
-
-    color:#111;
-
-    margin-bottom:28px;
+    transform:translateY(-25px);
 
 }
 
-.hero p{
 
-    color:#666;
-
-    font-size:18px;
-
-    line-height:1.8;
-
-    max-width:620px;
-
-    margin-bottom:45px;
-
-}
-
-/* ======================================= */
-/* BOTONES */
-/* ======================================= */
-
-.buttons{
-
-    display:flex;
-
-    gap:18px;
-
-    flex-wrap:wrap;
-
-}
-
-.primary,
-.secondary{
-
-    padding:18px 34px;
-
-    border-radius:999px;
-
-    font-size:16px;
-
-    transition:.3s;
-
-}
-
-.primary{
-
-    background:#302851;
-
-    color:#fff;
-
-    border:none;
-
-}
-
-.primary:hover{
-
-    transform:translateY(-3px);
-
-}
-
-.secondary{
-
-    background:#fff;
-
-    color:#111;
-
-    border:1px solid #DDD;
-
-}
-
-.secondary:hover{
-
-    border-color:#302851;
-
-}
-
-/* ======================================= */
-/* VIDEO */
-/* ======================================= */
 
 .hero-right{
 
@@ -130,278 +42,33 @@
 
     align-items:center;
 
-}
+    position:relative;
 
-.video-container{
+    overflow:visible;
 
-    width:100%;
-
-    display:flex;
-
-    justify-content:center;
-
-    align-items:center;
+    transform:translateY(-25px);
 
 }
 
-.video-container video{
 
-    width:125%;
-
-    max-width:none;
-
-    display:block;
-
-    object-fit:contain;
-
-}
-
-/* ================================================= */
-/*                  LAPTOP                           */
-/* ================================================= */
-
-@media(max-width:1200px){
-
-.hero{
-
-    gap:40px;
-
-}
-
-.hero h1{
-
-    font-size:58px;
-
-}
-
-.video-container video{
-
-    width:115%;
-
-}
-
-}
-
-/* ================================================= */
-/*                  TABLETS                          */
-/* ================================================= */
-
-@media(max-width:992px){
-
-.hero{
-
-    flex-direction:column;
-
-    text-align:center;
-
-    gap:60px;
-
-    min-height:auto;
-
-}
-
-.hero-left,
-.hero-right{
-
-    width:100%;
-
-    max-width:100%;
-
-}
-
-.hero h1{
-
-    font-size:52px;
-
-}
-
-.hero p{
-
-    margin:auto;
-
-    margin-bottom:40px;
-
-}
-
-.buttons{
-
-    justify-content:center;
-
-}
-
-.video-container{
-
-    width:100%;
-
-}
-
-.video-container video{
-
-    width:120%;
-
-}
-
-}
-
-/* ================================================= */
-/*                  MÓVILES                          */
-/* ================================================= */
-
-@media(max-width:768px){
-
-.hero{
-
-    padding-top:10px;
-
-    gap:50px;
-
-}
-
-.hero h1{
-
-    font-size:42px;
-
-    letter-spacing:-1px;
-
-    line-height:1.1;
-
-}
-
-.hero p{
-
-    font-size:16px;
-
-}
-
-.buttons{
-
-    width:100%;
-
-    flex-direction:column;
-
-    align-items:center;
-
-}
-
-.primary,
-.secondary{
-
-    width:100%;
-
-    max-width:360px;
-
-}
-
-.hero-right{
-
-    display:flex;
-
-    justify-content:center;
-
-    align-items:center;
-
-}
-
-.video-container{
-
-    width:100%;
-
-    display:flex;
-
-    justify-content:center;
-
-}
-
-.video-container video{
-
-    width:145%;
-
-    max-width:none;
-
-}
-
-}
-
-/* ================================================= */
-/*             MÓVILES PEQUEÑOS                      */
-/* ================================================= */
-
-@media(max-width:480px){
-
-.hero{
-
-    gap:40px;
-
-}
-
-.hero h1{
-
-    font-size:34px;
-
-}
-
-.hero p{
-
-    font-size:15px;
-
-}
-
-.video-container video{
-
-    width:160%;
-
-}
-
-.primary,
-.secondary{
-
-    max-width:100%;
-
-}
-
-}
-
-/* ================================================= */
-/*                     HERO                          */
-/* ================================================= */
-
-.hero{
-
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-
-    gap:70px;
-
-    min-height:calc(100vh - 80px);
-
-    padding-top:40px;
-
-}
-
-/* ======================================= */
-/* TEXTO */
-/* ======================================= */
-
-.hero-left{
-
-    flex:1;
-    max-width:48%;
-
-}
 
 .hero h1{
 
     font-family:"Space Grotesk";
+
     font-size:72px;
-    line-height:1.05;
-    letter-spacing:-2px;
+
+    line-height:1.1;
+
+    margin-bottom:25px;
 
     color:#111;
 
-    margin-bottom:28px;
+    letter-spacing:-2px;
 
 }
+
+
 
 .hero p{
 
@@ -411,32 +78,35 @@
 
     line-height:1.8;
 
-    max-width:620px;
-
     margin-bottom:45px;
+
+    max-width:600px;
 
 }
 
-/* ======================================= */
-/* BOTONES */
-/* ======================================= */
+
 
 .buttons{
 
     display:flex;
 
-    gap:18px;
-
-    flex-wrap:wrap;
+    gap:20px;
 
 }
 
-.primary,
-.secondary{
+
+
+.primary{
+
+    background:#302851;
+
+    color:white;
+
+    border:none;
 
     padding:18px 34px;
 
-    border-radius:999px;
+    border-radius:40px;
 
     font-size:16px;
 
@@ -444,15 +114,7 @@
 
 }
 
-.primary{
 
-    background:#302851;
-
-    color:#fff;
-
-    border:none;
-
-}
 
 .primary:hover{
 
@@ -460,15 +122,25 @@
 
 }
 
+
+
 .secondary{
 
-    background:#fff;
+    background:white;
 
     color:#111;
 
-    border:1px solid #DDD;
+    border:1px solid #DADADA;
+
+    padding:18px 34px;
+
+    border-radius:40px;
+
+    font-size:16px;
 
 }
+
+
 
 .secondary:hover{
 
@@ -476,250 +148,35 @@
 
 }
 
-/* ======================================= */
-/* VIDEO */
-/* ======================================= */
 
-.hero-right{
-
-    flex:1;
-
-    max-width:52%;
-
-    display:flex;
-
-    justify-content:center;
-
-    align-items:center;
-
-}
 
 .video-container{
 
     width:100%;
 
+    max-width:850px;
+
     display:flex;
 
     justify-content:center;
 
     align-items:center;
 
+    background:transparent;
+
 }
+
+
 
 .video-container video{
 
     width:125%;
 
-    max-width:none;
-
-    display:block;
+    height:auto;
 
     object-fit:contain;
 
-}
-
-/* ================================================= */
-/*                  LAPTOP                           */
-/* ================================================= */
-
-@media(max-width:1200px){
-
-.hero{
-
-    gap:40px;
-
-}
-
-.hero h1{
-
-    font-size:58px;
-
-}
-
-.video-container video{
-
-    width:115%;
-
-}
-
-}
-
-/* ================================================= */
-/*                  TABLETS                          */
-/* ================================================= */
-
-@media(max-width:992px){
-
-.hero{
-
-    flex-direction:column;
-
-    text-align:center;
-
-    gap:60px;
-
-    min-height:auto;
-
-}
-
-.hero-left,
-.hero-right{
-
-    width:100%;
-
-    max-width:100%;
-
-}
-
-.hero h1{
-
-    font-size:52px;
-
-}
-
-.hero p{
-
-    margin:auto;
-
-    margin-bottom:40px;
-
-}
-
-.buttons{
-
-    justify-content:center;
-
-}
-
-.video-container{
-
-    width:100%;
-
-}
-
-.video-container video{
-
-    width:120%;
-
-}
-
-}
-
-/* ================================================= */
-/*                  MÓVILES                          */
-/* ================================================= */
-
-@media(max-width:768px){
-
-.hero{
-
-    padding-top:10px;
-
-    gap:50px;
-
-}
-
-.hero h1{
-
-    font-size:42px;
-
-    letter-spacing:-1px;
-
-    line-height:1.1;
-
-}
-
-.hero p{
-
-    font-size:16px;
-
-}
-
-.buttons{
-
-    width:100%;
-
-    flex-direction:column;
-
-    align-items:center;
-
-}
-
-.primary,
-.secondary{
-
-    width:100%;
-
-    max-width:360px;
-
-}
-
-.hero-right{
-
-    display:flex;
-
-    justify-content:center;
-
-    align-items:center;
-
-}
-
-.video-container{
-
-    width:100%;
-
-    display:flex;
-
-    justify-content:center;
-
-}
-
-.video-container video{
-
-    width:145%;
-
-    max-width:none;
-
-}
-
-}
-
-/* ================================================= */
-/*             MÓVILES PEQUEÑOS                      */
-/* ================================================= */
-
-@media(max-width:480px){
-
-.hero{
-
-    gap:40px;
-
-}
-
-.hero h1{
-
-    font-size:34px;
-
-}
-
-.hero p{
-
-    font-size:15px;
-
-}
-
-.video-container video{
-
-    width:160%;
-
-}
-
-.primary,
-.secondary{
-
-    max-width:100%;
-
-}
+    display:block;
 
 }
 

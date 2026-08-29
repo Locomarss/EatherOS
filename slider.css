@@ -1,67 +1,17 @@
-/* ========================================= */
-/*               APPS TITLE                  */
-/* ========================================= */
-
-.apps-title{
-    width:100%;
-    text-align:center;
-    margin:0 auto 25px;
-    padding:0 20px;
-}
-
-.apps-title p{
-    font-family:"Space Grotesk";
-    font-size:22px;
-    font-weight:500;
-    color:#555;
-    letter-spacing:-.3px;
-}
-
-
-/* ========================================= */
-/*            CONTENEDOR SLIDER              */
-/* ========================================= */
-
 .apps-slider{
-
-    position:relative;
 
     width:100%;
 
     overflow:hidden;
 
-    display:flex;
+    padding:15px 0;
 
-    align-items:center;
+    position:relative;
 
-    justify-content:center;
-
-    padding:28px 0;
-
-    margin-bottom:60px;
-
-    -webkit-mask-image:linear-gradient(
-        to right,
-        transparent,
-        black 8%,
-        black 92%,
-        transparent
-    );
-
-    mask-image:linear-gradient(
-        to right,
-        transparent,
-        black 8%,
-        black 92%,
-        transparent
-    );
+    margin-top:50px;
 
 }
 
-
-/* ========================================= */
-/*             CARRIL                         */
-/* ========================================= */
 
 .slider-track{
 
@@ -69,122 +19,38 @@
 
     align-items:center;
 
-    gap:90px;
+    gap:110px;
 
     width:max-content;
 
-    animation:scrollApps 38s linear infinite;
+    animation:scrollApps 40s linear infinite;
 
 }
 
+.slider-track img{
 
-/* ========================================= */
-/*             LOGOS                         */
-/* ========================================= */
+    width:70px;
 
-.logo-box{
+    height:70px;
 
-    width:105px;
+    object-fit:contain;
 
-    height:105px;
+    padding:8px;
 
-    display:flex;
+    opacity:1;
 
-    justify-content:center;
-
-    align-items:center;
+    filter:none;
 
     flex-shrink:0;
 
 }
 
-.logo-box img{
+.slider-track img:hover{
 
-    max-width:72px;
-
-    max-height:72px;
-
-    object-fit:contain;
-
-    display:block;
+    transform:none;
 
 }
 
-
-/* Ajustes individuales */
-
-.chatgpt img{
-    width:74px;
-}
-
-.discord img{
-    width:62px;
-}
-
-.spotify img{
-    width:62px;
-}
-
-.google img{
-    width:72px;
-}
-
-.github img{
-    width:72px;
-}
-
-.excel img{
-    width:82px;
-}
-
-.word img{
-    width:58px;
-}
-
-.vscode img{
-    width:64px;
-}
-
-.brave img{
-
-    width:72px;
-
-    transform:scale(1.18);
-
-}
-
-.whatsapp img{
-
-    width:86px;
-
-    transform:scale(1.08);
-
-}
-
-.edge img{
-    width:62px;
-}
-
-.youtube img{
-
-    width:70px;
-
-    transform:scale(1.45);
-
-}
-
-.x img{
-    width:56px;
-}
-
-.opera img{
-    width:62px;
-}
-
-
-/* ========================================= */
-/*             ANIMACIÓN                     */
-/* ========================================= */
 
 @keyframes scrollApps{
 
@@ -202,468 +68,12 @@
 
 }
 
-
-/* ========================================= */
-/*              TABLET                       */
-/* ========================================= */
-
-@media (max-width:992px){
-
-    .apps-title p{
-
-        font-size:20px;
-
-    }
-
-    .slider-track{
-
-        gap:70px;
-
-        animation-duration:32s;
-
-    }
-
-    .logo-box{
-
-        width:88px;
-
-        height:88px;
-
-    }
-
-    .logo-box img{
-
-        max-width:60px;
-
-        max-height:60px;
-
-    }
-
-}
-
-
-/* ========================================= */
-/*              MÓVIL                        */
-/* ========================================= */
-
-@media (max-width:768px){
-
-    .apps-slider{
-
-        padding:18px 0;
-
-        margin-bottom:45px;
-
-    }
-
-    .apps-title{
-
-        margin-bottom:18px;
-
-    }
-
-    .apps-title p{
-
-        font-size:18px;
-
-    }
-
-    .slider-track{
-
-        gap:45px;
-
-        animation-duration:26s;
-
-    }
-
-    .logo-box{
-
-        width:72px;
-
-        height:72px;
-
-    }
-
-    .logo-box img{
-
-        max-width:48px;
-
-        max-height:48px;
-
-    }
-
-}
-
-
-/* ========================================= */
-/*          MÓVILES PEQUEÑOS                 */
-/* ========================================= */
-
-@media (max-width:480px){
-
-    .apps-title p{
-
-        font-size:16px;
-
-    }
-
-    .slider-track{
-
-        gap:32px;
-
-        animation-duration:22s;
-
-    }
-
-    .logo-box{
-
-        width:60px;
-
-        height:60px;
-
-    }
-
-    .logo-box img{
-
-        max-width:40px;
-
-        max-height:40px;
-
-    }
-
-}
-
-/* ========================================= */
-/*               APPS TITLE                  */
-/* ========================================= */
-
-.apps-title{
-    width:100%;
-    text-align:center;
-    margin:0 auto 25px;
-    padding:0 20px;
-}
-
-.apps-title p{
-    font-family:"Space Grotesk";
-    font-size:22px;
-    font-weight:500;
-    color:#555;
-    letter-spacing:-.3px;
-}
-
-
-/* ========================================= */
-/*            CONTENEDOR SLIDER              */
-/* ========================================= */
-
 .apps-slider{
 
-    position:relative;
+    -webkit-mask-image:linear-gradient(to right, transparent, black 10%, black 90%, transparent);
 
-    width:100%;
-
-    overflow:hidden;
-
-    display:flex;
-
-    align-items:center;
-
-    justify-content:center;
-
-    padding:28px 0;
-
-    margin-bottom:60px;
-
-    -webkit-mask-image:linear-gradient(
-        to right,
-        transparent,
-        black 8%,
-        black 92%,
-        transparent
-    );
-
-    mask-image:linear-gradient(
-        to right,
-        transparent,
-        black 8%,
-        black 92%,
-        transparent
-    );
+    mask-image:linear-gradient(to right, transparent, black 10%, black 90%, transparent);
 
 }
 
 
-/* ========================================= */
-/*             CARRIL                         */
-/* ========================================= */
-
-.slider-track{
-
-    display:flex;
-
-    align-items:center;
-
-    gap:90px;
-
-    width:max-content;
-
-    animation:scrollApps 38s linear infinite;
-
-}
-
-
-/* ========================================= */
-/*             LOGOS                         */
-/* ========================================= */
-
-.logo-box{
-
-    width:105px;
-
-    height:105px;
-
-    display:flex;
-
-    justify-content:center;
-
-    align-items:center;
-
-    flex-shrink:0;
-
-}
-
-.logo-box img{
-
-    max-width:72px;
-
-    max-height:72px;
-
-    object-fit:contain;
-
-    display:block;
-
-}
-
-
-/* Ajustes individuales */
-
-.chatgpt img{
-    width:74px;
-}
-
-.discord img{
-    width:62px;
-}
-
-.spotify img{
-    width:62px;
-}
-
-.google img{
-    width:72px;
-}
-
-.github img{
-    width:72px;
-}
-
-.excel img{
-    width:82px;
-}
-
-.word img{
-    width:58px;
-}
-
-.vscode img{
-    width:64px;
-}
-
-.brave img{
-
-    width:72px;
-
-    transform:scale(1.18);
-
-}
-
-.whatsapp img{
-
-    width:86px;
-
-    transform:scale(1.08);
-
-}
-
-.edge img{
-    width:62px;
-}
-
-.youtube img{
-
-    width:70px;
-
-    transform:scale(1.45);
-
-}
-
-.x img{
-    width:56px;
-}
-
-.opera img{
-    width:62px;
-}
-
-
-/* ========================================= */
-/*             ANIMACIÓN                     */
-/* ========================================= */
-
-@keyframes scrollApps{
-
-    from{
-
-        transform:translateX(0);
-
-    }
-
-    to{
-
-        transform:translateX(-50%);
-
-    }
-
-}
-
-
-/* ========================================= */
-/*              TABLET                       */
-/* ========================================= */
-
-@media (max-width:992px){
-
-    .apps-title p{
-
-        font-size:20px;
-
-    }
-
-    .slider-track{
-
-        gap:70px;
-
-        animation-duration:32s;
-
-    }
-
-    .logo-box{
-
-        width:88px;
-
-        height:88px;
-
-    }
-
-    .logo-box img{
-
-        max-width:60px;
-
-        max-height:60px;
-
-    }
-
-}
-
-
-/* ========================================= */
-/*              MÓVIL                        */
-/* ========================================= */
-
-@media (max-width:768px){
-
-    .apps-slider{
-
-        padding:18px 0;
-
-        margin-bottom:45px;
-
-    }
-
-    .apps-title{
-
-        margin-bottom:18px;
-
-    }
-
-    .apps-title p{
-
-        font-size:18px;
-
-    }
-
-    .slider-track{
-
-        gap:45px;
-
-        animation-duration:26s;
-
-    }
-
-    .logo-box{
-
-        width:72px;
-
-        height:72px;
-
-    }
-
-    .logo-box img{
-
-        max-width:48px;
-
-        max-height:48px;
-
-    }
-
-}
-
-
-/* ========================================= */
-/*          MÓVILES PEQUEÑOS                 */
-/* ========================================= */
-
-@media (max-width:480px){
-
-    .apps-title p{
-
-        font-size:16px;
-
-    }
-
-    .slider-track{
-
-        gap:32px;
-
-        animation-duration:22s;
-
-    }
-
-    .logo-box{
-
-        width:60px;
-
-        height:60px;
-
-    }
-
-    .logo-box img{
-
-        max-width:40px;
-
-        max-height:40px;
-
-    }
-
-}
