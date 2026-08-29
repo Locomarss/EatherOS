@@ -1,9 +1,10 @@
-document.addEventListener("DOMContentLoaded", () => {
 
+document.addEventListener("DOMContentLoaded", () => {
     const form = document.getElementById("betaForm");
 
-    form.addEventListener("submit", function (e) {
+    if (!form) return;
 
+    form.addEventListener("submit", function (e) {
         e.preventDefault();
 
         emailjs.sendForm(
@@ -11,7 +12,6 @@ document.addEventListener("DOMContentLoaded", () => {
             "TU_TEMPLATE_ID",
             form
         ).then(() => {
-
             Swal.fire({
                 icon: "success",
                 title: "Formulario enviado",
@@ -20,18 +20,13 @@ document.addEventListener("DOMContentLoaded", () => {
             });
 
             form.reset();
-
         }).catch(() => {
-
             Swal.fire({
                 icon: "error",
                 title: "Error",
                 text: "No se pudo enviar el formulario.",
                 confirmButtonColor: "#302851"
             });
-
         });
-
     });
-
 });
