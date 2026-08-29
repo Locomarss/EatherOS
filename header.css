@@ -1,743 +1,398 @@
-/* ================================================= */
-/*                 EATHER OS HEADER                  */
-/* ================================================= */
 
-:root{
-    --header-height:80px;
+/* =========================================================
+   EATHER OS — HEADER RESPONSIVE
+========================================================= */
+
+:root {
+    --header-height: 80px;
 }
 
 
-/* =============================== */
-/* HEADER */
-/* =============================== */
+/* =========================================================
+   HEADER
+========================================================= */
 
-header{
+header {
 
-    position:fixed;
+    position: fixed;
 
-    top:0;
-    left:0;
+    top: 0;
+    left: 0;
 
-    width:100%;
-    height:var(--header-height);
+    width: 100%;
+    height: var(--header-height);
 
-    display:flex;
+    display: flex;
 
-    justify-content:space-between;
+    justify-content: space-between;
+    align-items: center;
 
-    align-items:center;
+    padding: 0 clamp(20px, 6vw, 100px);
 
-    padding:0 clamp(20px,8%,100px);
+    background: rgba(255, 255, 255, 0.82);
 
-    background:rgba(255,255,255,.82);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
 
-    backdrop-filter:blur(20px);
+    border-bottom: 1px solid #ECECEC;
 
-    border-bottom:1px solid #ECECEC;
+    z-index: 9999;
 
-    z-index:9999;
-
-    transition:.35s ease;
-
-}
-
-
-/* =============================== */
-/* BODY OFFSET */
-/* =============================== */
-
-body{
-
-    padding-top:calc(var(--header-height) + 20px);
+    transition: 0.35s ease;
 
 }
 
 
-/* =============================== */
-/* LOGO */
-/* =============================== */
+/* =========================================================
+   BODY OFFSET
+========================================================= */
 
-.logo{
+body {
 
-    display:flex;
-
-    align-items:center;
-
-    gap:14px;
-
-    flex-shrink:0;
+    padding-top: calc(var(--header-height) + 20px);
 
 }
 
 
-.logo img{
+/* =========================================================
+   LOGO
+========================================================= */
 
-    width:42px;
+.logo {
 
-    height:auto;
+    display: flex;
 
-}
+    align-items: center;
 
+    gap: 14px;
 
-.logo span{
-
-    font-family:"Space Grotesk",sans-serif;
-
-    font-size:23px;
-
-    font-weight:700;
-
-    color:#111;
-
-    white-space:nowrap;
+    flex-shrink: 0;
 
 }
 
 
+.logo img {
 
-/* =============================== */
-/* NAV */
-/* =============================== */
+    width: 42px;
+    height: auto;
 
-nav{
-
-    display:flex;
-
-    align-items:center;
-
-    justify-content:center;
-
-    gap:34px;
+    display: block;
 
 }
 
 
-nav a{
+.logo span {
 
-    text-decoration:none;
+    font-family: "Space Grotesk", sans-serif;
 
-    color:#444;
+    font-size: 23px;
 
-    font-size:15px;
+    font-weight: 700;
 
-    font-weight:500;
+    color: #111;
 
-    white-space:nowrap;
-
-    transition:.25s ease;
+    white-space: nowrap;
 
 }
 
 
-nav a:hover{
+/* =========================================================
+   NAV
+========================================================= */
 
-    color:#302851;
+nav {
 
-}
+    display: flex;
 
+    align-items: center;
+    justify-content: center;
 
-
-/* =============================== */
-/* HEADER BUTTON */
-/* =============================== */
-
-header button{
-
-    border:none;
-
-    background:#302851;
-
-    color:white;
-
-    padding:14px 28px;
-
-    border-radius:999px;
-
-    font-size:15px;
-
-    font-weight:600;
-
-    white-space:nowrap;
-
-    transition:.3s ease;
+    gap: 34px;
 
 }
 
 
-header button:hover{
+nav a {
 
-    transform:translateY(-3px);
+    text-decoration: none;
 
-}
+    color: #444;
 
+    font-size: 15px;
 
+    font-weight: 500;
 
-/* ================================================= */
-/* TABLETS */
-/* ================================================= */
+    white-space: nowrap;
 
-@media(max-width:992px){
-
-
-    :root{
-
-        --header-height:150px;
-
-    }
-
-
-    header{
-
-        height:auto;
-
-        min-height:var(--header-height);
-
-        flex-direction:column;
-
-        justify-content:center;
-
-        gap:18px;
-
-        padding:20px;
-
-    }
-
-
-    nav{
-
-        width:100%;
-
-        flex-wrap:wrap;
-
-        gap:20px;
-
-        justify-content:center;
-
-    }
-
+    transition: color 0.25s ease;
 
 }
 
 
+nav a:hover {
 
-/* ================================================= */
-/* MOBILE */
-/* ================================================= */
-
-@media(max-width:768px){
-
-
-    :root{
-
-        --header-height:210px;
-
-    }
-
-
-    header{
-
-        padding:18px 16px;
-
-        gap:16px;
-
-    }
-
-
-
-    .logo{
-
-        width:100%;
-
-        justify-content:center;
-
-    }
-
-
-    .logo img{
-
-        width:36px;
-
-    }
-
-
-    .logo span{
-
-        font-size:19px;
-
-    }
-
-
-
-    nav{
-
-        width:100%;
-
-        display:flex;
-
-        flex-direction:row;
-
-        justify-content:flex-start;
-
-        overflow-x:auto;
-
-        flex-wrap:nowrap;
-
-        gap:26px;
-
-        padding:5px 10px;
-
-        scrollbar-width:none;
-
-    }
-
-
-    nav::-webkit-scrollbar{
-
-        display:none;
-
-    }
-
-
-
-    nav a{
-
-        font-size:15px;
-
-        flex-shrink:0;
-
-    }
-
-
-
-    header button{
-
-        width:100%;
-
-        max-width:360px;
-
-        height:52px;
-
-        font-size:16px;
-
-    }
-
+    color: #302851;
 
 }
 
 
+/* =========================================================
+   HEADER BUTTON
+========================================================= */
 
-/* ================================================= */
-/* MOBILE PEQUEÑO */
-/* ================================================= */
+header button {
 
-@media(max-width:480px){
+    border: none;
 
+    background: #302851;
 
-    :root{
+    color: white;
 
-        --header-height:220px;
+    padding: 14px 28px;
 
-    }
+    border-radius: 999px;
 
+    font-size: 15px;
 
-    .logo span{
+    font-weight: 600;
 
-        font-size:17px;
+    white-space: nowrap;
 
-    }
-
-
-    nav{
-
-        gap:22px;
-
-    }
-
-
-    nav a{
-
-        font-size:14px;
-
-    }
-
-
-    header button{
-
-        max-width:100%;
-
-    }
-
-
-}
-
-/* ================================================= */
-/*                 EATHER OS HEADER                  */
-/* ================================================= */
-
-:root{
-    --header-height:80px;
-}
-
-
-/* =============================== */
-/* HEADER */
-/* =============================== */
-
-header{
-
-    position:fixed;
-
-    top:0;
-    left:0;
-
-    width:100%;
-    height:var(--header-height);
-
-    display:flex;
-
-    justify-content:space-between;
-
-    align-items:center;
-
-    padding:0 clamp(20px,8%,100px);
-
-    background:rgba(255,255,255,.82);
-
-    backdrop-filter:blur(20px);
-
-    border-bottom:1px solid #ECECEC;
-
-    z-index:9999;
-
-    transition:.35s ease;
+    transition: transform 0.3s ease;
 
 }
 
 
-/* =============================== */
-/* BODY OFFSET */
-/* =============================== */
+header button:hover {
 
-body{
-
-    padding-top:calc(var(--header-height) + 20px);
+    transform: translateY(-3px);
 
 }
 
 
-/* =============================== */
-/* LOGO */
-/* =============================== */
+/* =========================================================
+   TABLETS
+========================================================= */
 
-.logo{
+@media (max-width: 992px) {
 
-    display:flex;
+    :root {
+        --header-height: 125px;
+    }
 
-    align-items:center;
 
-    gap:14px;
+    header {
 
-    flex-shrink:0;
+        height: auto;
+        min-height: var(--header-height);
+
+        flex-direction: column;
+
+        justify-content: center;
+
+        gap: 12px;
+
+        padding: 15px 20px;
+
+    }
+
+
+    .logo {
+
+        justify-content: center;
+
+    }
+
+
+    nav {
+
+        width: 100%;
+
+        justify-content: center;
+
+        align-items: center;
+
+        flex-wrap: wrap;
+
+        gap: 18px 28px;
+
+    }
+
+
+    nav a {
+
+        font-size: 15px;
+
+    }
+
+
+    header button {
+
+        position: absolute;
+
+        right: 20px;
+        top: 15px;
+
+    }
 
 }
 
 
-.logo img{
+/* =========================================================
+   MÓVILES
+========================================================= */
 
-    width:42px;
+@media (max-width: 768px) {
 
-    height:auto;
+    :root {
+        --header-height: 145px;
+    }
+
+
+    header {
+
+        min-height: var(--header-height);
+
+        padding: 14px 16px;
+
+        gap: 12px;
+
+    }
+
+
+    .logo {
+
+        width: 100%;
+
+        justify-content: center;
+
+    }
+
+
+    .logo img {
+
+        width: 34px;
+
+    }
+
+
+    .logo span {
+
+        font-size: 19px;
+
+    }
+
+
+    nav {
+
+        width: 100%;
+
+        display: flex;
+
+        justify-content: center;
+
+        align-items: center;
+
+        flex-wrap: wrap;
+
+        gap: 10px 22px;
+
+        padding: 0;
+
+    }
+
+
+    nav a {
+
+        font-size: 14px;
+
+    }
+
+
+    header button {
+
+        position: static;
+
+        width: auto;
+
+        min-width: 170px;
+
+        height: 42px;
+
+        padding: 10px 20px;
+
+        font-size: 14px;
+
+    }
 
 }
 
 
-.logo span{
+/* =========================================================
+   MÓVILES PEQUEÑOS
+========================================================= */
 
-    font-family:"Space Grotesk",sans-serif;
+@media (max-width: 480px) {
 
-    font-size:23px;
-
-    font-weight:700;
-
-    color:#111;
-
-    white-space:nowrap;
-
-}
+    :root {
+        --header-height: 150px;
+    }
 
 
+    header {
 
-/* =============================== */
-/* NAV */
-/* =============================== */
+        padding: 12px 12px;
 
-nav{
-
-    display:flex;
-
-    align-items:center;
-
-    justify-content:center;
-
-    gap:34px;
-
-}
-
-
-nav a{
-
-    text-decoration:none;
-
-    color:#444;
-
-    font-size:15px;
-
-    font-weight:500;
-
-    white-space:nowrap;
-
-    transition:.25s ease;
-
-}
-
-
-nav a:hover{
-
-    color:#302851;
-
-}
-
-
-
-/* =============================== */
-/* HEADER BUTTON */
-/* =============================== */
-
-header button{
-
-    border:none;
-
-    background:#302851;
-
-    color:white;
-
-    padding:14px 28px;
-
-    border-radius:999px;
-
-    font-size:15px;
-
-    font-weight:600;
-
-    white-space:nowrap;
-
-    transition:.3s ease;
-
-}
-
-
-header button:hover{
-
-    transform:translateY(-3px);
-
-}
-
-
-
-/* ================================================= */
-/* TABLETS */
-/* ================================================= */
-
-@media(max-width:992px){
-
-
-    :root{
-
-        --header-height:150px;
+        gap: 10px;
 
     }
 
 
-    header{
+    .logo {
 
-        height:auto;
-
-        min-height:var(--header-height);
-
-        flex-direction:column;
-
-        justify-content:center;
-
-        gap:18px;
-
-        padding:20px;
+        gap: 9px;
 
     }
 
 
-    nav{
+    .logo img {
 
-        width:100%;
-
-        flex-wrap:wrap;
-
-        gap:20px;
-
-        justify-content:center;
+        width: 30px;
 
     }
 
 
-}
+    .logo span {
 
-
-
-/* ================================================= */
-/* MOBILE */
-/* ================================================= */
-
-@media(max-width:768px){
-
-
-    :root{
-
-        --header-height:210px;
+        font-size: 17px;
 
     }
 
 
-    header{
+    nav {
 
-        padding:18px 16px;
-
-        gap:16px;
+        gap: 8px 16px;
 
     }
 
 
+    nav a {
 
-    .logo{
-
-        width:100%;
-
-        justify-content:center;
+        font-size: 13px;
 
     }
 
 
-    .logo img{
+    header button {
 
-        width:36px;
+        min-width: 155px;
 
-    }
+        height: 40px;
 
+        padding: 8px 18px;
 
-    .logo span{
-
-        font-size:19px;
-
-    }
-
-
-
-    nav{
-
-        width:100%;
-
-        display:flex;
-
-        flex-direction:row;
-
-        justify-content:flex-start;
-
-        overflow-x:auto;
-
-        flex-wrap:nowrap;
-
-        gap:26px;
-
-        padding:5px 10px;
-
-        scrollbar-width:none;
+        font-size: 13px;
 
     }
-
-
-    nav::-webkit-scrollbar{
-
-        display:none;
-
-    }
-
-
-
-    nav a{
-
-        font-size:15px;
-
-        flex-shrink:0;
-
-    }
-
-
-
-    header button{
-
-        width:100%;
-
-        max-width:360px;
-
-        height:52px;
-
-        font-size:16px;
-
-    }
-
-
-}
-
-
-
-/* ================================================= */
-/* MOBILE PEQUEÑO */
-/* ================================================= */
-
-@media(max-width:480px){
-
-
-    :root{
-
-        --header-height:220px;
-
-    }
-
-
-    .logo span{
-
-        font-size:17px;
-
-    }
-
-
-    nav{
-
-        gap:22px;
-
-    }
-
-
-    nav a{
-
-        font-size:14px;
-
-    }
-
-
-    header button{
-
-        max-width:100%;
-
-    }
-
 
 }

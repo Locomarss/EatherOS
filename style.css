@@ -1,474 +1,572 @@
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+
+/* =========================================================
+   EATHER OS
+   CSS PRINCIPAL — RESPONSIVE
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-html{
-    scroll-behavior:smooth;
+html {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
 }
 
-body{
+body {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
 
-    background:#ffffff;
+    background: #ffffff;
+    color: #111111;
 
-    color:#111111;
+    font-family: "Inter", sans-serif;
 
-    font-family:Inter,sans-serif;
-
-    overflow-x:hidden;
-
-}
-
-section{
-
-    width:100%;
-
-    padding:100px 8%;
-
-}
-
-button{
-
-    cursor:pointer;
-
-    font-family:Inter,sans-serif;
-
-}
-
-.logo-box{
-
-    width:110px;
-
-    height:110px;
-
-    display:flex;
-
-    justify-content:center;
-
-    align-items:center;
-
-    flex-shrink:0;
-
+    overflow-x: hidden;
 }
 
 
-.logo-box img{
+/* =========================================================
+   SECCIONES
+========================================================= */
 
-    width:75px;
+section {
+    width: 100%;
+    max-width: 100%;
 
-    height:75px;
+    padding: 100px 8%;
 
-    object-fit:contain;
+    scroll-margin-top: 100px;
 
+    overflow-x: hidden;
 }
 
 
-/* AJUSTES INDIVIDUALES */
+/* =========================================================
+   ELEMENTOS GENERALES
+========================================================= */
 
+img,
+video {
+    max-width: 100%;
+}
 
-.chatgpt img{
+button {
+    cursor: pointer;
+    font-family: "Inter", sans-serif;
+}
 
-    width:77px;
-
-    height:77px;
-
+a {
+    text-decoration: none;
 }
 
 
-.discord img{
+/* =========================================================
+   LOGOS DEL SLIDER
+========================================================= */
 
-    width:65px;
+.logo-box {
+    width: 110px;
+    height: 110px;
 
-    height:65px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 
+    flex: 0 0 110px;
+}
+
+.logo-box img {
+    width: 75px;
+    height: 75px;
+
+    max-width: 100%;
+    max-height: 100%;
+
+    object-fit: contain;
+
+    display: block;
 }
 
 
-.spotify img{
+/* =========================================================
+   TAMAÑOS DE LOGOS
+========================================================= */
 
-    width:65px;
+.chatgpt img {
+    width: 77px;
+    height: 77px;
+}
 
-    height:65px;
+.discord img {
+    width: 65px;
+    height: 65px;
+}
 
+.spotify img {
+    width: 65px;
+    height: 65px;
+}
+
+.google img {
+    width: 75px;
+    height: 55px;
+}
+
+.github img {
+    width: 75px;
+    height: 75px;
+}
+
+.excel img {
+    width: 90px;
+    height: 90px;
+}
+
+.word img {
+    width: 60px;
+    height: 60px;
+}
+
+.vscode img {
+    width: 70px;
+    height: 70px;
+}
+
+.brave img {
+    width: 70px;
+    height: 70px;
+    transform: scale(1.1);
+}
+
+.whatsapp img {
+    width: 80px;
+    height: 80px;
+}
+
+.edge img {
+    width: 65px;
+    height: 65px;
+}
+
+.youtube img {
+    width: 75px;
+    height: 75px;
+    transform: scale(1.1);
+}
+
+.x img {
+    width: 60px;
+    height: 60px;
+}
+
+.opera img {
+    width: 65px;
+    height: 65px;
 }
 
 
-.google img{
+/* =========================================================
+   TITULO APPS
+========================================================= */
 
-    width:75px;
+.apps-title {
+    width: 100%;
+    max-width: 100%;
 
-    height:55px;
+    text-align: center;
 
+    padding: 0 8%;
+
+    margin: 0 0 20px;
+}
+
+.apps-title p {
+    font-family: "Space Grotesk", sans-serif;
+
+    font-size: 22px;
+    font-weight: 500;
+
+    color: #555;
+
+    letter-spacing: -0.3px;
 }
 
 
-.github img{
+/* =========================================================
+   PRODUCT PREVIEW
+========================================================= */
 
-    width:75px;
+.product-preview {
+    width: 100%;
+    max-width: 100%;
 
-    height:75px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 
+    padding: 70px 8%;
+
+    overflow: hidden;
+}
+
+.preview-content {
+    width: 100%;
+    max-width: 1100px;
+
+    text-align: center;
+}
+
+.preview-content h2 {
+    font-family: "Space Grotesk", sans-serif;
+
+    font-size: 42px;
+    line-height: 1.15;
+
+    margin-bottom: 20px;
+}
+
+.preview-content p {
+    color: #666;
+
+    font-size: 18px;
+    line-height: 1.7;
+
+    max-width: 900px;
+
+    margin: 0 auto 40px;
+}
+
+.product-preview img {
+    display: block;
+
+    width: min(60%, 900px);
+    max-width: 100%;
+
+    height: auto;
+
+    margin: 0 auto;
+
+    object-fit: contain;
 }
 
 
-.excel img{
+/* =========================================================
+   BOTÓN BETA
+========================================================= */
 
-    width:100px;
+.beta-button-link {
+    display: flex;
 
-    height:100px;
+    justify-content: center;
+    align-items: center;
 
+    width: 100%;
+    max-width: 100%;
+
+    padding: 0 20px;
+}
+
+.BotonBeta {
+    display: block;
+
+    margin: 20px auto 70px;
+
+    background: #302851;
+    color: #ffffff;
+
+    border: 1px solid #DADADA;
+
+    padding: 18px 34px;
+
+    border-radius: 40px;
+
+    font-size: 16px;
+
+    transition: transform .35s ease;
+}
+
+.BotonBeta:hover {
+    transform: translateY(-5px);
 }
 
 
-.word img{
+/* =========================================================
+   ANIMACIÓN DE ENTRADA
+========================================================= */
 
-    width:60px;
+body {
+    opacity: 0;
 
-    height:60px;
+    transform: translateY(10px);
 
+    animation: pageEnter .45s ease forwards;
 }
 
+body.fade-out {
+    opacity: 0;
 
-.vscode img{
+    transform: translateY(10px);
 
-    width:70px;
-
-    height:70px;
-
+    transition: all .35s ease;
 }
 
-
-.brave img{
-
-    width:4000px;
-
-    height:4000px;
-
- transform:scale(1.3);
-}
-
-
-.whatsapp img{
-
-    width:170px;
-
-    height:150px;
-
-    transform:scale(1.1);
-
-}
-
-
-.edge img{
-
-    width:65px;
-
-    height:65px;
-
-}
-
-
-.youtube img,
-.youtube img:hover{
-
-    width:120px;
-
-    height:200px;
-
- transform:scale(1.9    );
-
-}
-
-
-.x img{
-
-    width:60px;
-
-    height:60px;
-
-}
-
-
-.opera img{
-
-    width:65px;
-
-    height:65px;
-
-}
-
-
-.apps-title{
-
-    width:100%;
-
-    text-align:center;
-
-    margin-top:0px;
-
-    margin-bottom:35px;
-
-}
-
-
-.apps-title p{
-
-    font-family:"Space Grotesk";
-
-    font-size:22px;
-
-    font-weight:500;
-
-    color:#555;
-
-    letter-spacing:-0.3px;
-
-}
-
-.apps-slider{
-
-    width:100%;
-
-    height:322px;
-
-    position:relative;
-
-    overflow:hidden;
-
-    display:flex;
-
-    align-items:center;
-
-}
-
-
-.slider-background{
-
-    position:absolute;
-
-    width:100%;
-
-    height:322px;
-
-    object-fit:cover;
-
-    left:0;
-
-    top:0;
-
-    z-index:0;
-
-    pointer-events:none;
-
-}
-
-
-.slider-track{
-
-    position:relative;
-
-    z-index:1;
-
-    display:flex;
-
-    align-items:center;
-
-    gap:80px;
-
-}
-
-.product-preview{
-
-    width:100%;
-
-    display:flex;
-
-    justify-content:center;
-
-    align-items:center;
-
-    padding:20px 8%;
-
-    overflow:hidden;
-
-}
-
-
-.product-preview img{
-
-    width:40%;
-
-    max-width:1000px;
-
-    height:auto;
-
-    object-fit:center;
-
-    display:center;
-    
-    transform:translateX(5px);
-
-}
-
-.preview-content{
-
-    text-align:center;
-
-    max-width:1100px;
-
-}
-
-
-.preview-content h2{
-
-    font-family:"Space Grotesk";
-
-    font-size:42px;
-
-    margin-bottom:15px;
-
-}
-
-
-.preview-content p{
-
-    color:#666;
-
-    font-size:18px;
-
-    margin-bottom:0px;
-
-}
-
-.BotonBeta{
-
-    display:block;
-
-    margin:40px auto 0;
-
-    justify-content:center;
-
-    margin-top:40px;
-
-    background:#302851;
-
-    color:#fff;
-
-    border:1px solid #DADADA;
-
-    padding:18px 34px;
-
-    border-radius:40px;
-
-    font-size:16px;
-
-}
-
-.BotonBeta:hover{
-
-    transform:translateY(-5px);
-    transition:transform .35s ease;
+@keyframes pageEnter {
+
+    from {
+        opacity: 0;
+        transform: translateY(10px);
     }
 
-    /* Animación de entrada */
-
-body{
-
-    opacity:0;
-
-    transform:translateY(10px);
-
-    animation:pageEnter .45s ease forwards;
-
-}
-
-
-/* Animación de salida */
-
-body.fade-out{
-
-    opacity:0;
-
-    transform:translateY(10px);
-
-    transition:all .35s ease;
-
-}
-
-
-@keyframes pageEnter{
-
-    from{
-
-        opacity:0;
-
-        transform:translateY(10px);
-
-    }
-
-    to{
-
-        opacity:1;
-
-        transform:translateY(0);
-
+    to {
+        opacity: 1;
+        transform: translateY(0);
     }
 
 }
 
-header nav a{
 
-    color:#111;
+/* =========================================================
+   NAV
+========================================================= */
 
-    text-decoration:none;
+header nav a {
+    color: #111;
 
-    font-weight:500;
+    text-decoration: none;
 
-    transition:color .3s ease;
+    font-weight: 500;
+
+    transition: color .3s ease;
+}
+
+header nav a:hover {
+    color: #6E4AFF;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 992px) {
+
+    section {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .apps-title {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .slider-track {
+        gap: 55px;
+    }
+
+    .logo-box {
+        width: 95px;
+        height: 95px;
+
+        flex-basis: 95px;
+    }
 
 }
 
 
-header nav a:hover{
+/* =========================================================
+   MÓVIL
+========================================================= */
 
-    color:#6E4AFF;
+@media (max-width: 768px) {
 
-    animation:floatLink .6s ease;
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
 
-}
+        overflow-x: hidden;
+    }
 
 
-@keyframes floatLink{
+    section {
+        width: 100%;
+        max-width: 100%;
 
-    0%{
+        padding-left: 0;
+        padding-right: 0;
+    }
 
-        transform:translateY(0);
+
+    /* -----------------------------------------------------
+       APPS TITLE
+    ----------------------------------------------------- */
+
+    .apps-title {
+
+        width: 100%;
+
+        padding-left: 20px;
+        padding-right: 20px;
+
+        margin-bottom: 5px;
 
     }
 
-    50%{
 
-        transform:translateY(-4px);
+    .apps-title p {
+
+        font-size: 18px;
+
+        line-height: 1.4;
 
     }
 
-    100%{
 
-        transform:translateY(0);
+    /* -----------------------------------------------------
+       PREVIEW
+    ----------------------------------------------------- */
+
+    .product-preview {
+
+        padding: 55px 16px 35px;
+
+    }
+
+
+    .preview-content {
+
+        width: 100%;
+        max-width: 100%;
+
+    }
+
+
+    .preview-content h2 {
+
+        font-size: clamp(28px, 8vw, 36px);
+
+        line-height: 1.12;
+
+    }
+
+
+    .preview-content p {
+
+        font-size: 15px;
+
+        line-height: 1.65;
+
+        margin-bottom: 30px;
+
+    }
+
+
+    .product-preview img {
+
+        width: 100%;
+        max-width: 100%;
+
+    }
+
+
+    /* -----------------------------------------------------
+       BETA
+    ----------------------------------------------------- */
+
+    .beta-button-link {
+
+        padding-left: 16px;
+        padding-right: 16px;
+
+    }
+
+
+    .BotonBeta {
+
+        width: 100%;
+        max-width: 300px;
+
+        padding: 15px 22px;
+
+        margin-bottom: 50px;
 
     }
 
 }
 
-html{
 
-    scroll-behavior:smooth;
+/* =========================================================
+   TELÉFONO PEQUEÑO
+========================================================= */
+
+@media (max-width: 480px) {
+
+    section {
+
+        padding-left: 0;
+        padding-right: 0;
+
+    }
+
+
+    .apps-title {
+
+        padding-left: 15px;
+        padding-right: 15px;
+
+    }
+
+
+    .apps-title p {
+
+        font-size: 16px;
+
+    }
+
+
+    .preview-content {
+
+        padding-left: 14px;
+        padding-right: 14px;
+
+    }
+
+
+    .preview-content h2 {
+
+        font-size: 28px;
+
+    }
+
+
+    .preview-content p {
+
+        font-size: 14px;
+
+    }
 
 }
 
-section{
 
-    scroll-margin-top:100px;
+/* =========================================================
+   TOUCH
+========================================================= */
+
+@media (hover: none) and (pointer: coarse) {
+
+    .primary:hover,
+    .secondary:hover,
+    .BotonBeta:hover {
+
+        transform: none;
+
+    }
 
 }
