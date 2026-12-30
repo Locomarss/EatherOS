@@ -17,3 +17,7 @@
 .auth-account{border-color:rgba(91,68,139,.15);background:#f7f4ff;color:#514667}
 .auth-mark{border-color:rgba(124,80,212,.18);background:radial-gradient(circle at 30% 25%,#f3edff,#faf8ff);box-shadow:0 0 28px rgba(150,111,228,.1)}
 .auth-submit{background:linear-gradient(100deg,#8c63e6,#7043cb);color:#fff}
+.auth-page{background:#fff}
+.auth-card{border-radius:8px;background:#fff;box-shadow:0 8px 26px rgba(40,31,53,.05)}
+.auth-mark{border-radius:50%;box-shadow:none}
+.auth-google-placeholder,.auth-input,.auth-submit{border-radius:4px}

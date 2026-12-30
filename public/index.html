@@ -8,9 +8,10 @@
   <link rel="icon" type="image/png" href="logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="site.css">
   <link rel="stylesheet" href="account.css">
+  <link rel="stylesheet" href="homepage.css">
   <script src="site.js" defer></script>
   <title>EATHER OS — Tu asistente, siempre a mano</title>
 </head>
@@ -37,93 +38,104 @@
   </header>
 
   <main id="contenido">
-    <section class="hero section-wrap">
+    <section class="hero section-wrap editorial-hero">
       <div class="hero-copy">
-        <p class="eyebrow">ASISTENTE DE ESCRITORIO PARA WINDOWS</p>
-        <h1>Tu espacio de trabajo.<br><span>Una conversación más cerca.</span></h1>
-        <p class="hero-lede">EATHER OS reúne una cápsula de escritorio y asistencia con IA para ayudarte a investigar, entender archivos y mantener el hilo de tus ideas.</p>
+        <p class="eyebrow hero-kicker"><span aria-hidden="true"></span>EATHER OS <i>/</i> PARA WINDOWS</p>
+        <h1>Mantén cerca<br><em>lo que importa.</em></h1>
+        <p class="hero-lede">Una cápsula de escritorio para preguntar, revisar tus archivos y volver al punto exacto donde dejaste una idea.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="/descargar">Descargar EATHER OS <span aria-hidden="true">↗</span></a>
-          <a class="button button-quiet" href="#funciones">Explorar funciones <span aria-hidden="true">↓</span></a>
+          <a class="button button-primary" href="#funciones">Conoce EATHER <span aria-hidden="true">↗</span></a>
+          <a class="button button-quiet" href="/descargar">Ver descargas</a>
         </div>
-        <p class="hero-note"><span aria-hidden="true">✦</span> Diseñado para Windows · Conexión a internet necesaria para las respuestas con IA</p>
+        <p class="hero-note"><span>Windows 10 y 11</span><i aria-hidden="true">·</i><span>Interfaz en español</span></p>
       </div>
-      <div class="hero-media hero-logo"><img class="hero-logo-image" src="logo-hero.png" alt="Logo de EATHER OS"></div>
+      <div class="hero-media experience-visual">
+        <div class="experience-window" role="img" aria-label="Vista ilustrativa de EATHER OS con una conversación y notas de proyecto">
+          <div class="experience-chrome">
+            <div class="experience-brand"><img src="logo.png" alt="" width="23" height="23"><span>EATHER <b>OS</b></span></div>
+            <span class="experience-mode">ESPACIO PERSONAL</span>
+            <div class="window-controls" aria-hidden="true"><i></i><i></i><i></i></div>
+          </div>
+          <div class="experience-body">
+            <aside class="experience-sidebar" aria-hidden="true">
+              <span class="sidebar-caption">TUS CONVERSACIONES</span>
+              <span class="sidebar-item is-current"><i></i> Ideas para el proyecto</span>
+              <span class="sidebar-item"><i></i> Notas de esta semana</span>
+              <span class="sidebar-item"><i></i> Una búsqueda pendiente</span>
+              <div class="sidebar-rule"></div>
+              <span class="sidebar-caption">A MANO</span>
+              <span class="sidebar-file"><b>PDF</b> brief-proyecto.pdf</span>
+              <span class="sidebar-file"><b>TXT</b> notas.txt</span>
+              <span class="sidebar-account"><span>EP</span> Espacio personal</span>
+            </aside>
+            <div class="experience-chat" aria-hidden="true">
+              <div class="chat-context"><span>IDEAS PARA EL PROYECTO</span><span>HOY, 10:42</span></div>
+              <div class="sample-question">Ayúdame a ordenar estas ideas.</div>
+              <div class="sample-answer">
+                <div class="answer-mark">E</div>
+                <div class="answer-copy">
+                  <span class="answer-name">EATHER</span>
+                  <p>Empecemos por la idea central. Después dejamos los siguientes pasos a la vista.</p>
+                  <div class="answer-outline"><span>01</span> La idea principal <span>02</span> Qué sigue</div>
+                </div>
+              </div>
+              <div class="sample-composer"><span>Escribe una pregunta o adjunta un archivo</span><b>↑</b></div>
+            </div>
+          </div>
+        </div>
+        <div class="experience-caption"><span>Una conversación que conserva el contexto.</span><span>VISTA ILUSTRATIVA</span></div>
+      </div>
     </section>
 
-    <section class="trust-strip section-wrap" aria-label="Resumen de funciones">
-      <span><b>01</b> Pregunta y continúa</span>
-      <span><b>02</b> Busca con fuentes</span>
-      <span><b>03</b> Trabaja con tus archivos</span>
+    <section class="trust-strip section-wrap editorial-proof" aria-label="Resumen de funciones">
+      <span><b>01</b> Preguntas con contexto</span>
+      <span><b>02</b> Búsquedas con fuentes</span>
+      <span><b>03</b> Archivos en la conversación</span>
     </section>
 
-    <section class="features section-wrap" id="funciones">
-      <div class="section-heading">
-        <p class="eyebrow">HECHO PARA TU FLUJO</p>
-        <h2>Más que una ventana de chat.</h2>
-        <p>EATHER OS vive en tu escritorio y suma herramientas para pasar de una pregunta a una tarea concreta.</p>
+    <section class="features section-wrap editorial-features" id="funciones">
+      <div class="section-heading editorial-heading">
+        <div><p class="eyebrow">01 <i>/</i> FUNCIONES</p><h2>Una pregunta.<br>Varios caminos.</h2></div>
+        <p>EATHER OS te acompaña desde la primera duda hasta el siguiente paso: con búsquedas, archivos y respuestas que puedes guardar.</p>
       </div>
       <div class="feature-grid">
         <article class="feature-card feature-card-large">
-          <div class="feature-icon icon-orbit" aria-hidden="true">✧</div>
-          <p class="card-kicker">A TU ALCANCE</p>
-          <h3>Una cápsula que acompaña tu escritorio</h3>
-          <p>Abre el asistente desde una interfaz flotante y amplía el espacio cuando necesites trabajar con más contexto.</p>
-          <div class="capsule-preview" aria-hidden="true"><span class="capsule-orb"></span><span class="capsule-line"></span><span class="capsule-line short"></span></div>
+          <span class="feature-number">01</span><div><p class="card-kicker">EN TU ESCRITORIO</p><h3>La cápsula está a mano.</h3><p>Empieza con una pregunta y amplía la ventana cuando quieras trabajar con más contexto.</p></div>
         </article>
         <article class="feature-card">
-          <div class="feature-icon" aria-hidden="true">⌕</div>
-          <p class="card-kicker">INFORMACIÓN ACTUAL</p>
-          <h3>Búsqueda web con fuentes</h3>
-          <p>Pide una búsqueda y revisa enlaces de referencia junto con la respuesta.</p>
+          <span class="feature-number">02</span><div><p class="card-kicker">INVESTIGAR</p><h3>Busca y vuelve a la fuente.</h3><p>Cuando pides una búsqueda, puedes revisar los enlaces junto con la respuesta.</p></div>
         </article>
         <article class="feature-card">
-          <div class="feature-icon" aria-hidden="true">▷</div>
-          <p class="card-kicker">VIDEO Y CONTEXTO</p>
-          <h3>Encuentra y consulta videos</h3>
-          <p>Busca videos de YouTube o pregunta sobre un enlace. Puede usar subtítulos públicos cuando estén disponibles.</p>
+          <span class="feature-number">03</span><div><p class="card-kicker">VER CON MÁS CONTEXTO</p><h3>Pregunta sobre un video.</h3><p>Busca videos o consulta un enlace. Puede usar subtítulos públicos cuando estén disponibles.</p></div>
         </article>
         <article class="feature-card">
-          <div class="feature-icon" aria-hidden="true">▤</div>
-          <p class="card-kicker">TUS DOCUMENTOS</p>
-          <h3>Adjunta archivos y sigue el hilo</h3>
-          <p>Consulta documentos, hojas de cálculo, imágenes y archivos de texto o código dentro de una conversación.</p>
-          <div class="file-chips" aria-label="Formatos admitidos"><span>PDF</span><span>DOCX</span><span>XLSX</span><span>CSV</span><span>TXT</span><span>+</span></div>
+          <span class="feature-number">04</span><div><p class="card-kicker">TUS ARCHIVOS</p><h3>Pregunta sobre lo que adjuntas.</h3><p>Consulta documentos, hojas de cálculo, imágenes y archivos de texto o código dentro del mismo hilo.</p><div class="file-chips" aria-label="Formatos admitidos"><span>PDF</span><span>DOCX</span><span>XLSX</span><span>CSV</span><span>TXT</span></div></div>
         </article>
         <article class="feature-card">
-          <div class="feature-icon" aria-hidden="true">↗</div>
-          <p class="card-kicker">RESULTADOS CLAROS</p>
-          <h3>Respuestas listas para usar</h3>
-          <p>Organiza contenido con tablas, código y enlaces. Exporta tus respuestas en formatos comunes.</p>
+          <span class="feature-number">05</span><div><p class="card-kicker">LLEVAR CONTIGO</p><h3>Guarda lo que te sirve.</h3><p>Organiza una respuesta y expórtala en formatos habituales para seguir trabajando.</p></div>
         </article>
         <article class="feature-card">
-          <div class="feature-icon" aria-hidden="true">✓</div>
-          <p class="card-kicker">TÚ DECIDES</p>
-          <h3>Acciones con confirmación</h3>
-          <p>Cuando solicitas abrir una aplicación o un enlace, EATHER OS te pide confirmarlo antes de hacerlo.</p>
+          <span class="feature-number">06</span><div><p class="card-kicker">TÚ DECIDES</p><h3>Confirma antes de abrir.</h3><p>Las solicitudes para abrir una aplicación o un enlace pasan por tu confirmación.</p></div>
         </article>
       </div>
       <p class="feature-footnote">La IA utiliza un servicio en la nube configurado y requiere internet. Las funciones disponibles dependen de ese servicio y de la configuración de la instalación.</p>
     </section>
 
     <section class="how section-wrap" id="como-funciona">
-      <div class="section-heading">
-        <p class="eyebrow">EMPIEZA EN UNOS PASOS</p>
-        <h2>Instálalo. Ábrelo. Pregunta.</h2>
-      </div>
+      <div class="how-intro"><p class="eyebrow">02 <i>/</i> PARA EMPEZAR</p><h2>Así de simple.</h2><p>Un lugar para iniciar una conversación y seguir desde ahí.</p></div>
       <div class="steps-grid">
-        <article class="step"><span class="step-number">01</span><h3>Revisa la descarga</h3><p>Consulta la página para ver el estado de publicación del instalador para Windows.</p></article>
-        <article class="step"><span class="step-number">02</span><h3>Instala EATHER OS</h3><p>Abre el archivo descargado y sigue los pasos del instalador.</p></article>
-        <article class="step"><span class="step-number">03</span><h3>Inicia una conversación</h3><p>Pregunta, adjunta un archivo o solicita una búsqueda desde la cápsula.</p></article>
+        <article class="step"><span class="step-number">01</span><div><h3>Descarga</h3><p>Revisa el estado del instalador para Windows.</p></div></article>
+        <article class="step"><span class="step-number">02</span><div><h3>Abre la cápsula</h3><p>Inicia EATHER OS y deja el espacio a tu medida.</p></div></article>
+        <article class="step"><span class="step-number">03</span><div><h3>Sigue el hilo</h3><p>Pregunta, adjunta un archivo o busca una fuente.</p></div></article>
       </div>
       <div class="download-band">
-        <div><p class="eyebrow">LISTO PARA CONOCERLO</p><h2>Haz espacio para una nueva forma de trabajar.</h2></div>
-        <a class="button button-primary" href="/descargar">Ir a descargas <span aria-hidden="true">↗</span></a>
+        <div><p class="eyebrow">EATHER OS PARA WINDOWS</p><h2>El siguiente paso empieza aquí.</h2></div>
+        <a class="button button-primary" href="/descargar">Consultar descarga <span aria-hidden="true">↗</span></a>
       </div>
     </section>
 
     <section class="faq section-wrap" id="preguntas">
-      <div class="section-heading"><p class="eyebrow">PREGUNTAS FRECUENTES</p><h2>Lo esencial, claro.</h2></div>
+      <div class="section-heading"><p class="eyebrow">03 <i>/</i> PREGUNTAS</p><h2>Antes de empezar.</h2></div>
       <div class="faq-list">
         <details><summary>¿EATHER OS funciona sin internet?</summary><p>La interfaz puede abrirse en Windows, pero las respuestas de IA y las búsquedas requieren conexión a internet y un servicio en la nube configurado.</p></details>
         <details><summary>¿Qué archivos puedo adjuntar?</summary><p>Admite imágenes y archivos como PDF, TXT, CSV, Excel, Word y formatos de texto o código. Hay límites de tamaño y cantidad para cada tipo.</p></details>
