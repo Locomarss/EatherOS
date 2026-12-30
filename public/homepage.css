@@ -1,6 +1,7 @@
 :root{--ink:#211d29;--ink-soft:#686373;--line-soft:#e9e5ed;--violet:#7350bd;--violet-soft:#f2eef9}
 body{background:#fff;color:var(--ink);font-family:"DM Sans",Inter,Segoe UI,sans-serif}
 .site-header{max-width:1210px;height:82px;border-bottom-color:#eeeaf2}
+.download-page .site-header,.download-page .site-footer{width:min(100%,1210px)}
 .brand{font-size:15px;letter-spacing:.08em}
 .site-nav{gap:31px;color:#5e5967;font-size:13px}
 .site-nav>a:not(.button):hover,.footer-links a:hover{color:var(--violet)}
