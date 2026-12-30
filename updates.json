@@ -1,0 +1,24 @@
+{
+  "version": "0.1.0",
+  "title": "EATHER OS 0.1.0",
+  "summary": "La primera versión de EATHER OS reúne una cápsula de escritorio, conversaciones con IA en la nube y herramientas para buscar y trabajar con información.",
+  "features": [
+    {
+      "title": "Cápsula de escritorio",
+      "description": "Accede al asistente desde una interfaz flotante y amplíala cuando quieras más espacio.",
+      "icon": "sparkles"
+    },
+    {
+      "title": "Búsqueda web y YouTube",
+      "description": "Consulta resultados web con fuentes y videos con subtítulos públicos disponibles.",
+      "icon": "search"
+    },
+    {
+      "title": "Archivos y exportación",
+      "description": "Pregunta sobre documentos e imágenes y exporta respuestas a formatos comunes.",
+      "icon": "file"
+    }
+  ],
+  "installer_url": ""
+}
+

@@ -1,415 +1,148 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-
 <head>
-
-    <meta charset="UTF-8">
-
-    <meta name="viewport"
-        content="width=device-width, initial-scale=1.0">
-
-    <link rel="icon" type="image/png" href="/logo.png">
-
-    <title>EATHER OS</title>
-
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="header.css">
-    <link rel="stylesheet" href="hero.css">
-    <link rel="stylesheet" href="features.css">
-    <link rel="stylesheet" href="footer.css">
-    <link rel="stylesheet" href="slider.css">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;700&display=swap"
-        rel="stylesheet">
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0912">
+  <meta name="description" content="EATHER OS es un asistente inteligente para Windows: conversa, busca en la web, entiende archivos y te ayuda desde una cápsula de escritorio.">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
+  <title>EATHER OS — Tu asistente, siempre a mano</title>
 </head>
-
 <body>
-
-    <!-- =========================
-         HEADER
-    ========================== -->
-
-    <header>
-
-        <div class="logo">
-
-            <img src="logo.png" alt="Logo EATHER OS">
-
-            <span>EATHER OS</span>
-
-        </div>
-
-        <nav>
-
-            <a href="index.html">Inicio</a>
-
-            <a href="#funciones">Proyecto</a>
-
-            <a href="Info.html">Funciones</a>
-
-            <a href="#">Contacto</a>
-
-        </nav>
-
-        <a href="beta.html" class="header-beta-link">
-
-            <button type="button">
-                Únete a la Beta
-            </button>
-
-        </a>
-
-    </header>
-
-
-    <!-- =========================
-         HERO
-    ========================== -->
-
-    <section class="hero">
-
-        <div class="hero-left">
-
-            <h1>
-                La IA, justo cuando la necesitas.
-            </h1>
-
-            <p>
-                EATHER OS es una capa inteligente que vive en la parte superior de tu pantalla,
-                permitiéndote hacer preguntas rápidas o mantener conversaciones con IA sin
-                interrumpir lo que estás haciendo.
-            </p>
-
-            <div class="buttons">
-
-                <a href="beta.html">
-
-                    <button type="button" class="primary">
-                        Unirme a la Beta
-                    </button>
-
-                </a>
-
-                <a href="info.html">
-
-                    <button type="button" class="secondary">
-                        Saber más
-                    </button>
-
-                </a>
-
-            </div>
-
-        </div>
-
-
-        <div class="hero-right">
-
-            <div class="video-container">
-
-                <video
-                    autoplay
-                    muted
-                    loop
-                    playsinline>
-
-                    <source src="demo.mp4" type="video/mp4">
-
-                    Tu navegador no soporta videos HTML5.
-
-                </video>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- =========================
-         APPS TITLE
-    ========================== -->
-
-    <div class="apps-title">
-
-        <p>
-            Diseñado para convivir con tus herramientas favoritas
-        </p>
-
-    </div>
-
-
-    <!-- =========================
-         APPS SLIDER
-    ========================== -->
-
-    <section class="apps-slider">
-
-        <div class="slider-track">
-
-
-            <div class="logo-box chatgpt">
-                <img src="chatgpt.png" alt="ChatGPT">
-            </div>
-
-            <div class="logo-box discord">
-                <img src="discord.webp" alt="Discord">
-            </div>
-
-            <div class="logo-box spotify">
-                <img src="spotify.webp" alt="Spotify">
-            </div>
-
-            <div class="logo-box google">
-                <img src="google.svg" alt="Google">
-            </div>
-
-            <div class="logo-box github">
-                <img src="github.png" alt="GitHub">
-            </div>
-
-            <div class="logo-box excel">
-                <img src="excel.webp" alt="Excel">
-            </div>
-
-            <div class="logo-box word">
-                <img src="word.webp" alt="Word">
-            </div>
-
-            <div class="logo-box vscode">
-                <img src="vscode.webp" alt="VS Code">
-            </div>
-
-            <div class="logo-box brave">
-                <img src="brave.png" alt="Brave">
-            </div>
-
-            <div class="logo-box whatsapp">
-                <img src="whatsapp.png" alt="WhatsApp">
-            </div>
-
-            <div class="logo-box edge">
-                <img src="microsoftEdge.png" alt="Microsoft Edge">
-            </div>
-
-            <div class="logo-box youtube">
-                <img src="youtube.webp" alt="YouTube">
-            </div>
-
-            <div class="logo-box x">
-                <img src="x.png" alt="X">
-            </div>
-
-            <div class="logo-box opera">
-                <img src="opera.png" alt="Opera">
-            </div>
-
-
-            <!-- REPETICIÓN PARA LOOP -->
-
-            <div class="logo-box chatgpt">
-                <img src="chatgpt.png" alt="ChatGPT">
-            </div>
-
-            <div class="logo-box discord">
-                <img src="discord.webp" alt="Discord">
-            </div>
-
-            <div class="logo-box spotify">
-                <img src="spotify.webp" alt="Spotify">
-            </div>
-
-            <div class="logo-box google">
-                <img src="google.svg" alt="Google">
-            </div>
-
-            <div class="logo-box github">
-                <img src="github.png" alt="GitHub">
-            </div>
-
-            <div class="logo-box excel">
-                <img src="excel.webp" alt="Excel">
-            </div>
-
-            <div class="logo-box word">
-                <img src="word.webp" alt="Word">
-            </div>
-
-            <div class="logo-box vscode">
-                <img src="vscode.webp" alt="VS Code">
-            </div>
-
-            <div class="logo-box brave">
-                <img src="brave.png" alt="Brave">
-            </div>
-
-            <div class="logo-box whatsapp">
-                <img src="whatsapp.png" alt="WhatsApp">
-            </div>
-
-            <div class="logo-box edge">
-                <img src="microsoftEdge.png" alt="Microsoft Edge">
-            </div>
-
-            <div class="logo-box youtube">
-                <img src="youtube.webp" alt="YouTube">
-            </div>
-
-            <div class="logo-box x">
-                <img src="x.png" alt="X">
-            </div>
-
-            <div class="logo-box opera">
-                <img src="opera.png" alt="Opera">
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- =========================
-         CARACTERÍSTICAS
-    ========================== -->
-
-    <section class="features" id="funciones">
-
-        <div class="card">
-
-            <h3>
-                Preguntas Flash
-            </h3>
-
-            <p>
-                Haz preguntas rápidas en cualquier momento sin abrir nuevas ventanas.
-            </p>
-
-        </div>
-
-
-        <div class="card">
-
-            <h3>
-                Conversaciones con IA
-            </h3>
-
-            <p>
-                Continúa conversaciones naturales con tu asistente inteligente.
-            </p>
-
-        </div>
-
-
-        <div class="card">
-
-            <h3>
-                Siempre Disponible
-            </h3>
-
-            <p>
-                Accede a la IA desde la parte superior de tu pantalla cuando la necesites.
-            </p>
-
-        </div>
-
-
-        <div class="card">
-
-            <h3>
-                Ligero y Minimalista
-            </h3>
-
-            <p>
-                Diseñado para ayudarte sin distraerte de tu trabajo.
-            </p>
-
-        </div>
-
-    </section>
-
-
-    <!-- =========================
-         PRODUCT PREVIEW
-    ========================== -->
-
-    <section class="product-preview">
-
-        <div class="preview-content">
-
-            <h2>
-                Una nueva forma de interactuar con la IA
-            </h2>
-
-            <p>
-                Postulate para ser uno de los primeros en probar
-                <strong style="color: #302851;">
-                    EATHER OS
-                </strong>
-                y descubre cómo la inteligencia artificial puede integrarse
-                de manera fluida en tu flujo de trabajo diario.
-            </p>
-
-            <img
-                src="BC.png"
-                alt="Interfaz EATHER OS">
-
-        </div>
-
-    </section>
-
-
-    <!-- =========================
-         BETA BUTTON
-    ========================== -->
-
-    <a href="beta.html" class="beta-button-link">
-
-        <button
-            type="button"
-            class="BotonBeta">
-
-            Unirme a la Beta
-
-        </button>
-
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="EATHER OS, inicio">
+      <img src="logo.png" alt="" width="38" height="38">
+      <span>EATHER<span class="brand-os">OS</span></span>
     </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+      <a href="#funciones">Funciones</a>
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="Info.html">Más información</a>
+      <a class="button button-small button-outline" href="descargar.html">Descargar</a>
+    </nav>
+  </header>
 
+  <main id="contenido">
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> ASISTENTE DE ESCRITORIO PARA WINDOWS</p>
+        <h1>Tu espacio de trabajo.<br><span>Una conversación más cerca.</span></h1>
+        <p class="hero-lede">EATHER OS reúne una cápsula de escritorio y asistencia con IA para ayudarte a investigar, entender archivos y mantener el hilo de tus ideas.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="descargar.html">Descargar EATHER OS <span aria-hidden="true">↗</span></a>
+          <a class="button button-quiet" href="#funciones">Explorar funciones <span aria-hidden="true">↓</span></a>
+        </div>
+        <p class="hero-note"><span aria-hidden="true">✦</span> Diseñado para Windows · Conexión a internet necesaria para las respuestas con IA</p>
+      </div>
+      <div class="hero-media">
+        <div class="media-frame">
+          <video controls playsinline preload="metadata" poster="logo.png" aria-label="Demostración de EATHER OS">
+            <source src="demo.mp4" type="video/mp4">
+            Tu navegador no puede reproducir este video.
+          </video>
+          <div class="media-caption"><span class="play-mark" aria-hidden="true">▶</span><span><strong>EATHER OS en acción</strong><small>Conoce la cápsula de escritorio</small></span><span class="media-duration">VIDEO</span></div>
+        </div>
+        <div class="glow glow-one"></div><div class="glow glow-two"></div>
+      </div>
+    </section>
 
-    <!-- =========================
-         FOOTER
-    ========================== -->
+    <section class="trust-strip section-wrap" aria-label="Resumen de funciones">
+      <span><b>01</b> Pregunta y continúa</span>
+      <span><b>02</b> Busca con fuentes</span>
+      <span><b>03</b> Trabaja con tus archivos</span>
+    </section>
 
-    <footer>
+    <section class="features section-wrap" id="funciones">
+      <div class="section-heading">
+        <p class="eyebrow">HECHO PARA TU FLUJO</p>
+        <h2>Más que una ventana de chat.</h2>
+        <p>EATHER OS vive en tu escritorio y suma herramientas para pasar de una pregunta a una tarea concreta.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card feature-card-large">
+          <div class="feature-icon icon-orbit" aria-hidden="true">✧</div>
+          <p class="card-kicker">A TU ALCANCE</p>
+          <h3>Una cápsula que acompaña tu escritorio</h3>
+          <p>Abre el asistente desde una interfaz flotante y amplía el espacio cuando necesites trabajar con más contexto.</p>
+          <div class="capsule-preview" aria-hidden="true"><span class="capsule-orb"></span><span class="capsule-line"></span><span class="capsule-line short"></span></div>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">⌕</div>
+          <p class="card-kicker">INFORMACIÓN ACTUAL</p>
+          <h3>Búsqueda web con fuentes</h3>
+          <p>Pide una búsqueda y revisa enlaces de referencia junto con la respuesta.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">▷</div>
+          <p class="card-kicker">VIDEO Y CONTEXTO</p>
+          <h3>Encuentra y consulta videos</h3>
+          <p>Busca videos de YouTube o pregunta sobre un enlace. Puede usar subtítulos públicos cuando estén disponibles.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">▤</div>
+          <p class="card-kicker">TUS DOCUMENTOS</p>
+          <h3>Adjunta archivos y sigue el hilo</h3>
+          <p>Consulta documentos, hojas de cálculo, imágenes y archivos de texto o código dentro de una conversación.</p>
+          <div class="file-chips" aria-label="Formatos admitidos"><span>PDF</span><span>DOCX</span><span>XLSX</span><span>CSV</span><span>TXT</span><span>+</span></div>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">↗</div>
+          <p class="card-kicker">RESULTADOS CLAROS</p>
+          <h3>Respuestas listas para usar</h3>
+          <p>Organiza contenido con tablas, código y enlaces. Exporta tus respuestas en formatos comunes.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">✓</div>
+          <p class="card-kicker">TÚ DECIDES</p>
+          <h3>Acciones con confirmación</h3>
+          <p>Cuando solicitas abrir una aplicación o un enlace, EATHER OS te pide confirmarlo antes de hacerlo.</p>
+        </article>
+      </div>
+      <p class="feature-footnote">La IA utiliza un servicio en la nube configurado y requiere internet. Las funciones disponibles dependen de ese servicio y de la configuración de la instalación.</p>
+    </section>
 
-        <img
-            src="logo.png"
-            alt="Logo EATHER OS">
+    <section class="how section-wrap" id="como-funciona">
+      <div class="section-heading">
+        <p class="eyebrow">EMPIEZA EN UNOS PASOS</p>
+        <h2>Instálalo. Ábrelo. Pregunta.</h2>
+      </div>
+      <div class="steps-grid">
+        <article class="step"><span class="step-number">01</span><h3>Descarga el instalador</h3><p>Obtén el instalador oficial para Windows desde la página de descarga.</p></article>
+        <article class="step"><span class="step-number">02</span><h3>Instala EATHER OS</h3><p>Abre el archivo descargado y sigue los pasos del instalador.</p></article>
+        <article class="step"><span class="step-number">03</span><h3>Inicia una conversación</h3><p>Pregunta, adjunta un archivo o solicita una búsqueda desde la cápsula.</p></article>
+      </div>
+      <div class="download-band">
+        <div><p class="eyebrow">LISTO PARA CONOCERLO</p><h2>Haz espacio para una nueva forma de trabajar.</h2></div>
+        <a class="button button-primary" href="descargar.html">Ir a descargas <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
 
-        <p>
-            Construyendo una nueva forma de interactuar
-            con la inteligencia artificial.
-        </p>
+    <section class="faq section-wrap" id="preguntas">
+      <div class="section-heading"><p class="eyebrow">PREGUNTAS FRECUENTES</p><h2>Lo esencial, claro.</h2></div>
+      <div class="faq-list">
+        <details><summary>¿EATHER OS funciona sin internet?</summary><p>La interfaz puede abrirse en Windows, pero las respuestas de IA y las búsquedas requieren conexión a internet y un servicio en la nube configurado.</p></details>
+        <details><summary>¿Qué archivos puedo adjuntar?</summary><p>Admite imágenes y archivos como PDF, TXT, CSV, Excel, Word y formatos de texto o código. Hay límites de tamaño y cantidad para cada tipo.</p></details>
+        <details><summary>¿Puedo exportar una respuesta?</summary><p>Sí. La aplicación ofrece exportación a PDF, DOCX, Markdown, JSON y CSV.</p></details>
+        <details><summary>¿Cómo se actualiza?</summary><p>EATHER OS comprueba si hay una nueva versión. Cuando una actualización esté publicada, mostrará sus novedades y abrirá el enlace del instalador.</p></details>
+      </div>
+    </section>
+  </main>
 
-        <small>
-            © 2026 EATHER OS. Todos los derechos reservados.
-        </small>
-
-    </footer>
-
-
-    <!-- =========================
-         SCRIPTS
-    ========================== -->
-
-    <script src="header.js"></script>
-    <script src="animations.js"></script>
-    <script src="script.js"></script>
-    <script src="transition.js"></script>
-
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="index.html"><img src="logo.png" alt="" width="30" height="30"><span>EATHER<span class="brand-os">OS</span></span></a>
+    <p>Una idea clara. Un espacio más tuyo.</p>
+    <div class="footer-links"><a href="Info.html">Funciones y detalles</a><a href="descargar.html">Descargas</a><a href="#contenido">Volver arriba ↑</a></div>
+    <small>© <span data-current-year></span> EATHER OS</small>
+  </footer>
 </body>
-
 </html>
+
