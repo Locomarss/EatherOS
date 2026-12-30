@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0912">
+  <meta name="description" content="Inicia sesión en tu cuenta de EATHER OS.">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="auth.css">
+  <script src="site.js" defer></script>
+  <script src="auth-config.js"></script>
+  <script src="auth.js" defer></script>
+  <title>Inicia sesión · EATHER OS</title>
+</head>
+<body class="auth-page" data-auth-page="entry">
+  <header class="site-header auth-header">
+    <a class="brand" href="/" aria-label="EATHER OS, inicio"><img src="logo.png" alt="" width="38" height="38"><span>EATHER<span class="brand-os">OS</span></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Navegación principal"><a href="/">Volver al inicio</a><a class="button button-small button-outline" href="/descargar">Descargar</a></nav>
+  </header>
+  <main class="auth-main">
+    <section class="auth-card" aria-labelledby="auth-title">
+      <div class="auth-mark"><img src="logo.png" alt=""></div>
+      <div class="auth-heading">
+        <p class="eyebrow">TU ESPACIO, EN TODAS PARTES</p>
+        <h1 id="auth-title">Inicia sesión</h1>
+        <p>Entra a EATHER OS y continúa tu trabajo con la misma cuenta en la web y en la app.</p>
+      </div>
+      <div class="auth-google-wrap"><div id="google-signin" class="auth-google-placeholder">Preparando acceso con Google…</div></div>
+      <div class="auth-divider">o continúa con tu correo</div>
+      <form class="auth-form" id="email-entry-form">
+        <div class="auth-field"><label for="entry-email">Correo electrónico</label><input class="auth-input" id="entry-email" type="email" name="email" autocomplete="email" placeholder="nombre@correo.com" required></div>
+        <button class="auth-submit" type="submit">Continuar con correo</button>
+      </form>
+      <p class="auth-message" id="auth-message" role="status" aria-live="polite"></p>
+      <p class="auth-switch">¿Aún no tienes cuenta? <a class="auth-link" href="/acceso-manual?modo=registro">Crea una cuenta</a></p>
+      <p class="auth-note">Al continuar, tu cuenta se sincroniza de forma segura con EATHER OS.</p>
+    </section>
+  </main>
+  <footer class="auth-footer">Una idea clara. Un espacio más tuyo.</footer>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0912">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="auth.css">
+  <script src="auth-config.js"></script>
+  <script src="auth.js" defer></script>
+  <title>Sesión iniciada · EATHER OS</title>
+</head>
+<body class="auth-page" data-auth-page="success">
+  <header class="site-header auth-header"><a class="brand" href="/" aria-label="EATHER OS, inicio"><img src="logo.png" alt="" width="38" height="38"><span>EATHER<span class="brand-os">OS</span></span></a></header>
+  <main class="auth-main">
+    <section class="auth-card auth-success-card" aria-labelledby="auth-title">
+      <div class="auth-success-icon" aria-hidden="true">✓</div>
+      <p class="eyebrow">CUENTA CONECTADA</p>
+      <h1 id="auth-title">Iniciaste sesión correctamente</h1>
+      <p id="success-copy">Tu cuenta EATHER OS ya está lista.</p>
+      <div class="auth-account" id="success-account" hidden></div>
+      <a class="button button-primary" href="/descargar">Volver a EATHER OS <span aria-hidden="true">↗</span></a>
+      <p class="auth-note">Si abriste esta página desde la app, vuelve a EATHER OS para continuar.</p>
+    </section>
+  </main>
+  <footer class="auth-footer">Una idea clara. Un espacio más tuyo.</footer>
+</body>
+</html>

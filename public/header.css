@@ -1,0 +1,398 @@
+
+/* =========================================================
+   EATHER OS — HEADER RESPONSIVE
+========================================================= */
+
+:root {
+    --header-height: 80px;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+header {
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: var(--header-height);
+
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 clamp(20px, 6vw, 100px);
+
+    background: rgba(255, 255, 255, 0.82);
+
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+
+    border-bottom: 1px solid #ECECEC;
+
+    z-index: 9999;
+
+    transition: 0.35s ease;
+
+}
+
+
+/* =========================================================
+   BODY OFFSET
+========================================================= */
+
+body {
+
+    padding-top: calc(var(--header-height) + 20px);
+
+}
+
+
+/* =========================================================
+   LOGO
+========================================================= */
+
+.logo {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    flex-shrink: 0;
+
+}
+
+
+.logo img {
+
+    width: 42px;
+    height: auto;
+
+    display: block;
+
+}
+
+
+.logo span {
+
+    font-family: "Space Grotesk", sans-serif;
+
+    font-size: 23px;
+
+    font-weight: 700;
+
+    color: #111;
+
+    white-space: nowrap;
+
+}
+
+
+/* =========================================================
+   NAV
+========================================================= */
+
+nav {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 34px;
+
+}
+
+
+nav a {
+
+    text-decoration: none;
+
+    color: #444;
+
+    font-size: 15px;
+
+    font-weight: 500;
+
+    white-space: nowrap;
+
+    transition: color 0.25s ease;
+
+}
+
+
+nav a:hover {
+
+    color: #302851;
+
+}
+
+
+/* =========================================================
+   HEADER BUTTON
+========================================================= */
+
+header button {
+
+    border: none;
+
+    background: #302851;
+
+    color: white;
+
+    padding: 14px 28px;
+
+    border-radius: 999px;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    white-space: nowrap;
+
+    transition: transform 0.3s ease;
+
+}
+
+
+header button:hover {
+
+    transform: translateY(-3px);
+
+}
+
+
+/* =========================================================
+   TABLETS
+========================================================= */
+
+@media (max-width: 992px) {
+
+    :root {
+        --header-height: 125px;
+    }
+
+
+    header {
+
+        height: auto;
+        min-height: var(--header-height);
+
+        flex-direction: column;
+
+        justify-content: center;
+
+        gap: 12px;
+
+        padding: 15px 20px;
+
+    }
+
+
+    .logo {
+
+        justify-content: center;
+
+    }
+
+
+    nav {
+
+        width: 100%;
+
+        justify-content: center;
+
+        align-items: center;
+
+        flex-wrap: wrap;
+
+        gap: 18px 28px;
+
+    }
+
+
+    nav a {
+
+        font-size: 15px;
+
+    }
+
+
+    header button {
+
+        position: absolute;
+
+        right: 20px;
+        top: 15px;
+
+    }
+
+}
+
+
+/* =========================================================
+   MÓVILES
+========================================================= */
+
+@media (max-width: 768px) {
+
+    :root {
+        --header-height: 145px;
+    }
+
+
+    header {
+
+        min-height: var(--header-height);
+
+        padding: 14px 16px;
+
+        gap: 12px;
+
+    }
+
+
+    .logo {
+
+        width: 100%;
+
+        justify-content: center;
+
+    }
+
+
+    .logo img {
+
+        width: 34px;
+
+    }
+
+
+    .logo span {
+
+        font-size: 19px;
+
+    }
+
+
+    nav {
+
+        width: 100%;
+
+        display: flex;
+
+        justify-content: center;
+
+        align-items: center;
+
+        flex-wrap: wrap;
+
+        gap: 10px 22px;
+
+        padding: 0;
+
+    }
+
+
+    nav a {
+
+        font-size: 14px;
+
+    }
+
+
+    header button {
+
+        position: static;
+
+        width: auto;
+
+        min-width: 170px;
+
+        height: 42px;
+
+        padding: 10px 20px;
+
+        font-size: 14px;
+
+    }
+
+}
+
+
+/* =========================================================
+   MÓVILES PEQUEÑOS
+========================================================= */
+
+@media (max-width: 480px) {
+
+    :root {
+        --header-height: 150px;
+    }
+
+
+    header {
+
+        padding: 12px 12px;
+
+        gap: 10px;
+
+    }
+
+
+    .logo {
+
+        gap: 9px;
+
+    }
+
+
+    .logo img {
+
+        width: 30px;
+
+    }
+
+
+    .logo span {
+
+        font-size: 17px;
+
+    }
+
+
+    nav {
+
+        gap: 8px 16px;
+
+    }
+
+
+    nav a {
+
+        font-size: 13px;
+
+    }
+
+
+    header button {
+
+        min-width: 155px;
+
+        height: 40px;
+
+        padding: 8px 18px;
+
+        font-size: 13px;
+
+    }
+
+}
