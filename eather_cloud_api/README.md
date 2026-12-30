@@ -12,6 +12,11 @@ $env:EATHER_AUTH_DB="C:\eatheros-data\accounts.sqlite3"
 $env:EATHER_AUTH_ORIGINS="https://eatheros.vercel.app"
 ```
 
+For the hosted service, connect the Supabase project to Vercel and provide
+`SUPABASE_URL` plus `SUPABASE_SERVICE_ROLE_KEY` (or the integration's
+`SUPABASE_SECRET_KEY`). Run `supabase_schema.sql` once in the Supabase SQL
+Editor. Local development falls back to SQLite when those variables are absent.
+
 ## Run Locally
 
 ```powershell
@@ -30,8 +35,11 @@ Then configure the app with:
   "cloud_api_url": "http://127.0.0.1:8000/v1",
   "cloud_api_key": "",
   "cloud_model": "",
-  "auth_api_url": "https://api.eatheros.app"
+  "auth_api_url": "https://eatheros.vercel.app"
 }
 ```
 
-The static site defaults to `https://api.eatheros.app` and can be pointed at another API by changing `eatherOSweb/eatherOSweb/auth-config.js`. The email/password service uses SQLite and scrypt password hashes. Use HTTPS for every public deployment and back up the persistent database.
+The website and desktop app use `https://eatheros.vercel.app` for sign-in. The
+website calls the API on its own origin. Manual accounts use scrypt password
+hashes. Use HTTPS for every public deployment and back up the persistent
+database.
