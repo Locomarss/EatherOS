@@ -60,6 +60,7 @@
       method,
       headers,
       body: body ? JSON.stringify(body) : undefined,
+      credentials: "same-origin",
     });
     let payload = {};
     try { payload = await response.json(); } catch { /* The message below covers invalid responses. */ }

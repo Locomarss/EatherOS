@@ -24,7 +24,6 @@ router = APIRouter(prefix="/v1/auth", tags=["authentication"])
 PUBLIC_GOOGLE_CLIENT_ID = "108011756039-5taq02j3jriobo36dp0ne5fqub4a5a2p.apps.googleusercontent.com"
 GOOGLE_CLIENT_ID = os.getenv("GOOGLE_CLIENT_ID", PUBLIC_GOOGLE_CLIENT_ID).strip()
 COOKIE_NAME = "eather_session"
-COOKIE_DOMAIN = os.getenv("EATHER_AUTH_COOKIE_DOMAIN", "").strip() or None
 COOKIE_SECURE = os.getenv("EATHER_AUTH_COOKIE_SECURE", "true").strip().lower() not in {"0", "false", "no"}
 SESSION_SECONDS = 60 * 60 * 24 * 30
 ALLOWED_ORIGINS = tuple(
@@ -64,6 +63,18 @@ def _issue_session(user_id: str) -> str:
         int(time.time()) + SESSION_SECONDS,
     )
     return token
+
+
+def _set_session_cookie(response: Response, token: str) -> None:
+    response.set_cookie(
+        COOKIE_NAME,
+        token,
+        max_age=SESSION_SECONDS,
+        path="/",
+        secure=COOKIE_SECURE,
+        httponly=True,
+        samesite="lax",
+    )
 
 
 def _current_user(request: Request) -> Any:
@@ -130,7 +141,7 @@ async def auth_config() -> dict[str, Any]:
 
 
 @router.post("/register")
-async def register(request: Request) -> dict[str, Any]:
+async def register(request: Request, response: Response) -> dict[str, Any]:
     _require_allowed_origin(request)
     data = await _json(request)
     email = _email(data.get("email"))
@@ -146,6 +157,7 @@ async def register(request: Request) -> dict[str, Any]:
         email=email, name=name, provider="email", password_salt=salt, password_hash=password_hash
     )
     token = _issue_session(str(_field(row, "id")))
+    _set_session_cookie(response, token)
     return {"user": _profile(row), "access_token": token}
 
 
@@ -159,7 +171,7 @@ def _stored_bytes(value: Any) -> bytes:
 
 
 @router.post("/login")
-async def login(request: Request) -> dict[str, Any]:
+async def login(request: Request, response: Response) -> dict[str, Any]:
     _require_allowed_origin(request)
     data = await _json(request)
     email = _email(data.get("email"))
@@ -177,11 +189,12 @@ async def login(request: Request) -> dict[str, Any]:
     if row is None or not hmac.compare_digest(supplied, expected) or not _field(row, "password_hash", None):
         raise HTTPException(status_code=401, detail="Correo o contraseña incorrectos.")
     token = _issue_session(str(_field(row, "id")))
+    _set_session_cookie(response, token)
     return {"user": _profile(row), "access_token": token}
 
 
 @router.post("/google")
-async def google_login(request: Request) -> dict[str, Any]:
+async def google_login(request: Request, response: Response) -> dict[str, Any]:
     _require_allowed_origin(request)
     if not GOOGLE_CLIENT_ID:
         raise HTTPException(status_code=503, detail="El acceso con Google aún no está configurado.")
@@ -213,12 +226,19 @@ async def google_login(request: Request) -> dict[str, Any]:
     if row is None:
         raise HTTPException(status_code=500, detail="No se pudo completar el acceso con Google.")
     token = _issue_session(str(_field(row, "id")))
+    _set_session_cookie(response, token)
     return {"user": _profile(row), "access_token": token}
 
 
 @router.get("/me")
-async def who_am_i(request: Request) -> dict[str, Any]:
-    return {"user": _profile(_current_user(request))}
+async def who_am_i(request: Request, response: Response) -> dict[str, Any]:
+    user = _current_user(request)
+    authorization = request.headers.get("authorization", "")
+    bearer = authorization[7:].strip() if authorization.lower().startswith("bearer ") else ""
+    token = bearer or request.cookies.get(COOKIE_NAME, "")
+    if token:
+        _set_session_cookie(response, token)
+    return {"user": _profile(user)}
 
 
 @router.post("/logout")
@@ -229,7 +249,7 @@ async def logout(request: Request, response: Response) -> dict[str, bool]:
     token = bearer or request.cookies.get(COOKIE_NAME, "")
     if token:
         account_store.delete_session(hashlib.sha256(token.encode()).hexdigest())
-    response.delete_cookie(COOKIE_NAME, domain=COOKIE_DOMAIN, path="/", secure=COOKIE_SECURE, httponly=True, samesite="lax")
+    response.delete_cookie(COOKIE_NAME, path="/", secure=COOKIE_SECURE, httponly=True, samesite="lax")
     return {"signed_out": True}
 
 
